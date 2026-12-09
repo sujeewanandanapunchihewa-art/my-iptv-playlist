@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz" x-tvg-url="https://kanya.io"
+#EXTM3U url-tvg="https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz" x-tvg-url="https://www.open-epg.com/files/india.xml.gz"
 
 #EXTINF:-1 tvg-id="B4UMusic" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" group-title="Music",B4U Music (1080p)
 https://amg01408-amg01408c5-amgplt0747.playout.now3.amagi.tv/b4um001/playlist.m3u8
@@ -134,3 +134,6 @@ https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 
 #EXTINF:-1 tvg-id="https://images.pluto.tv/channels/6490254fd2c47c00083a5743/colorLogoPNG_1771233599160.png" tvg-logo="" group-title="Music",That's 80s(1080p)
 https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5lKdaJwkW2dFiGQMXthZSCupWAEZNt1dkGDi88mObpjiNEmocB6WaT18&s=720&Height=540" tvg-logo="" group-title="Movies",AXN(1080p)
+http://170.83.16.50/AXN/index.m3u8
