@@ -209,3 +209,15 @@ https://lightningnow90-samsungau.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Music",90s & 00s Music
 https://d1cj21il6keqa2.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 group-title="Music",1HD Music
+https://1hdru-hls-otcnet.cdnvideo.ru/onehdmusic/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="DeluxeMusic.de@SD" group-title="Music",Deluxe Music
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
+
+#EXTINF:-1 tvg-id="m2oTV.it@SD" group-title="Music",m2o TV
+https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC156R/playlist.m3u8
+
+#EXTINF:-1 group-title="Music",Totalmusic
+https://totalmusic.live/hls/stream.m3u8
