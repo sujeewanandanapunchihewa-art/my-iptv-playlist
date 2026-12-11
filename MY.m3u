@@ -200,3 +200,12 @@ https://d9quh89lh7dtw.cloudfront.net/public-output/index.m3u8
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
 #EXTINF:-1 tvg-name="Fox Weather" group-title="Weather",Fox Weather
 https://247wlive.foxweather.com/stream/index.m3u8
+
+#EXTINF:-1 tvg-id="Vevo90s.us@SD" group-title="Music",Vevo 90s
+https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8
+
+#EXTINF:-1 tvg-id="Now90s.uk@SD" group-title="Music",NOW 90s
+https://lightningnow90-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 group-title="Music",90s & 00s Music
+https://d1cj21il6keqa2.cloudfront.net/playlist.m3u8
