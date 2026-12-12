@@ -228,7 +228,7 @@ https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC156R/p
 #EXTINF:-1 group-title="Music",Totalmusic
 https://totalmusic.live/hls/stream.m3u8
 
-#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" group-title="纪录片 Documentary",CGTN Documentary
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" group-title="Documentary",CGTN Documentary
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="DAAITV.id@SD" group-title="中文 Chinese",大愛電視 DaAi TV
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
