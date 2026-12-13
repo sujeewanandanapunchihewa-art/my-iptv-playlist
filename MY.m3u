@@ -238,3 +238,17 @@ https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/mast
 
 http://cdnua05.hls.tv/942/hls/8743361621b245838bee193c9ec28322/3987/stream.m3u8
 
+#EXTINF:-1 tvg-id="HistoryTV18.in@HD" group-title="Documentary",History TV18 HD (Hindi)
+https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/ts-ap-s1-n1/playlist/amg01448-samsungindia-historychannelhindi-samsungin/playlist.m3u8
+
+#EXTINF:-1 tvg-id="HistoryTV18.in@HD" group-title="Documentary",History TV18 HD (English/Hindi)
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/HistoryTV18HD.m3u8
+
+#EXTINF:-1 tvg-id="HITSMovies.sg@HD" group-title="Movies",HITS Movies HD
+https://thinkkast.dpdns.org/tkk-ph/i7/hits_movies/hits-movies.m3u8
+
+#EXTINF:-1 tvg-id="MovieSphere.us@SD" group-title="Movies",MovieSphere
+https://moviesphere-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CinevaultClassics.us@SD" group-title="Movies",Cinevault Classics
+https://cinevaultclassics-samsungau.amagi.tv/playlist.m3u8
