@@ -1,37 +1,32 @@
-from playwright.sync_api import sync_playwright
+
+import os
+import subprocess
 
 M3U_FILE = "MY.m3u"
 CHANNEL_NAME = "ITN Sri Lanka"
-ITN_WEB_URL = "https://www.itn.lk/live/"
+ITN_YT_URL = "https://www.youtube.com/@ITNSriLanka/live"
+COOKIE_FILE = "cookies.txt"
 
-def get_m3u8_via_browser():
-    found_url = None
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        context = browser.new_context(
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-        )
-        page = context.new_page()
+def get_yt_m3u8():
+    cmd = ["yt-dlp", "-g", "-f", "best"]
+    if os.path.exists(COOKIE_FILE):
+        cmd.extend(["--cookies", COOKIE_FILE])
+    cmd.append(ITN_YT_URL)
 
-        def handle_request(request):
-            nonlocal found_url
-            if ".m3u8" in request.url and not found_url:
-                found_url = request.url
+    try:
+        result = subprocess.run(cmd, capture_output=True, text=True, timeout=45)
+        lines = [line.strip() for line in result.stdout.splitlines() if line.strip().startswith("http")]
+        if lines:
+            return lines[0]
+        else:
+            print("yt-dlp stderr:", result.stderr)
+    except Exception as e:
+        print(f"YouTube fetch failed: {e}")
+    return None
 
-        page.on("request", handle_request)
-        try:
-            page.goto(ITN_WEB_URL, wait_until="networkidle", timeout=30000)
-            page.wait_for_timeout(5000)
-        except Exception as e:
-            print(f"Page load warning: {e}")
-        finally:
-            browser.close()
-    return found_url
-
-new_url = get_m3u8_via_browser()
+new_url = get_yt_m3u8()
 
 if new_url:
-    print(f"Found M3U8: {new_url}")
     with open(M3U_FILE, "r", encoding="utf-8") as f:
         lines = f.readlines()
 
@@ -46,6 +41,6 @@ if new_url:
     if updated:
         with open(M3U_FILE, "w", encoding="utf-8") as f:
             f.writelines(lines)
-        print("MY.m3u updated successfully!")
+        print("MY.m3u updated successfully with ITN stream!")
 else:
-    print("Could not capture M3U8 URL from network requests.")
+    print("Could not retrieve a valid M3U8 URL.")
