@@ -1,44 +1,37 @@
-import re
-import subprocess
-import urllib.request
+from playwright.sync_api import sync_playwright
 
 M3U_FILE = "MY.m3u"
 CHANNEL_NAME = "ITN Sri Lanka"
 ITN_WEB_URL = "https://www.itn.lk/live/"
-ITN_YT_URL = "https://www.youtube.com/@ITNSriLanka/live"
 
-def get_web_m3u8():
-    try:
-        req = urllib.request.Request(
-            ITN_WEB_URL,
-            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
+def get_m3u8_via_browser():
+    found_url = None
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
         )
-        with urllib.request.urlopen(req, timeout=20) as res:
-            html = res.read().decode("utf-8", errors="ignore")
-        # පිටුව තුළ ඇති index.m3u8 හෝ playlist.m3u8 ලින්ක් එක සෙවීම
-        match = re.search(r'(https?://[^\s"\'<>]+?\.m3u8[^\s"\'<>]*)', html)
-        if match:
-            return match.group(1)
-    except Exception as e:
-        print(f"Web fetch failed: {e}")
-    return None
+        page = context.new_page()
 
-def get_yt_m3u8():
-    try:
-        result = subprocess.run(
-            ["yt-dlp", "-g", "-f", "best", ITN_YT_URL],
-            capture_output=True, text=True, timeout=30
-        )
-        url = result.stdout.strip().splitlines()[0]
-        if url.startswith("http"):
-            return url
-    except Exception as e:
-        print(f"YouTube fetch failed: {e}")
-    return None
+        def handle_request(request):
+            nonlocal found_url
+            if ".m3u8" in request.url and not found_url:
+                found_url = request.url
 
-new_url = get_web_m3u8() or get_yt_m3u8()
+        page.on("request", handle_request)
+        try:
+            page.goto(ITN_WEB_URL, wait_until="networkidle", timeout=30000)
+            page.wait_for_timeout(5000)
+        except Exception as e:
+            print(f"Page load warning: {e}")
+        finally:
+            browser.close()
+    return found_url
+
+new_url = get_m3u8_via_browser()
 
 if new_url:
+    print(f"Found M3U8: {new_url}")
     with open(M3U_FILE, "r", encoding="utf-8") as f:
         lines = f.readlines()
 
@@ -53,8 +46,6 @@ if new_url:
     if updated:
         with open(M3U_FILE, "w", encoding="utf-8") as f:
             f.writelines(lines)
-        print(f"Updated {CHANNEL_NAME} URL successfully.")
-    else:
-        print("URL unchanged or channel marker not found.")
+        print("MY.m3u updated successfully!")
 else:
-    print("Could not retrieve a valid M3U8 URL.")
+    print("Could not capture M3U8 URL from network requests.")
