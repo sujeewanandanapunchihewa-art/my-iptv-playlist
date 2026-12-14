@@ -1,0 +1,32 @@
+name: Update Custom EPG
+
+on:
+  schedule:
+    - cron: '0 */12 * * *' # සෑම පැය 12කට වරක් ස්වයංක්‍රීයව යාවත්කාලීන වේ
+  workflow_dispatch: # ඔබට අවශ්‍ය ඕනෑම වේලාවක අතින් (Manual) run කිරීමට
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run EPG Merger
+        run: python merge_epg.py
+
+      - name: Commit and push updated EPG
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add custom_epg.xml.gz
+          git commit -m "Auto-update custom_epg.xml.gz" || exit 0
+          git push
