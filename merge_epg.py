@@ -5,7 +5,8 @@ import xml.etree.ElementTree as ET
 # ඔබට අවශ්‍ය EPG මූලාශ්‍ර ලින්ක් මෙහි ඇතුළත් කර ඇත (Pluto TV + India)
 EPG_URLS = [
     "https://github.com/matthuisman/i.mjh.nz/raw/master/PlutoTV/all.xml.gz",
-    "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz"
+    "https://epgshare01.online/epgshare01/epg_ripper_IN4.xml.gz",
+    "https://epgshare01.online/epgshare01/epg_ripper_LK1.xml.gz"
 ]
 
 root = ET.Element("tv")
