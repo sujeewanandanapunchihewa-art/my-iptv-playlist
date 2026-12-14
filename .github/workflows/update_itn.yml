@@ -20,13 +20,16 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install Playwright and Chromium
-        run: |
-          pip install playwright
-          playwright install chromium
+      - name: Install yt-dlp
+        run: pip install -U yt-dlp
 
-      - name: Fetch latest ITN M3U8 and update MY.m3u
-        run: python update_itn.py
+      - name: Create temporary cookies file and update MY.m3u
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          echo "$YT_COOKIES" > cookies.txt
+          python update_itn.py
+          rm -f cookies.txt
 
       - name: Commit and push updated MY.m3u
         run: |
