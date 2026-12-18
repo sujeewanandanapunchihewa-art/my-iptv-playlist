@@ -2,7 +2,7 @@ name: Auto-Update ITN Stream
 
 on:
   schedule:
-    - cron: '0 */4 * * *'
+    - cron: '0 */4 * * *' # සෑම පැය 4කට වරක් ස්වයංක්‍රීයව යාවත්කාලීන වේ
   workflow_dispatch:
 
 permissions:
@@ -20,21 +20,19 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Install yt-dlp
-        run: pip install -U yt-dlp
-
-      - name: Create temporary cookies file and update MY.m3u
-        env:
-          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+      - name: Install Playwright and Chromium
         run: |
-          echo "$YT_COOKIES" > cookies.txt
-          python update_itn.py
-          rm -f cookies.txt
+          pip install playwright
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Capture ITN M3U8 and update MY.m3u
+        run: python update_itn.py
 
       - name: Commit and push updated MY.m3u
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add MY.m3u
-          git commit -m "Auto-update ITN stream URL" || exit 0
+          git commit -m "Auto-update ITN comcities stream URL" || exit 0
           git push
