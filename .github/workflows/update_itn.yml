@@ -2,7 +2,7 @@ name: Auto-Update ITN Stream
 
 on:
   schedule:
-    - cron: '0 */4 * * *' # සෑම පැය 4කට වරක් ස්වයංක්‍රීයව යාවත්කාලීන වේ
+    - cron: '0 */4 * * *'
   workflow_dispatch:
 
 permissions:
@@ -30,8 +30,6 @@ jobs:
         run: python update_itn.py
 
       - name: Commit and push updated MY.m3u
-        run: |
-          - name: Commit and push updated MY.m3u
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
