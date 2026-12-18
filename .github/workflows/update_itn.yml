@@ -35,4 +35,5 @@ jobs:
           git config --local user.name "GitHub Action"
           git add MY.m3u
           git commit -m "Auto-update ITN comcities stream URL" || exit 0
+          git pull --rebase origin main
           git push
