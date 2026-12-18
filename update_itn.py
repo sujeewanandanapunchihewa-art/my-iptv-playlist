@@ -17,7 +17,7 @@ def get_comcities_m3u8():
             nonlocal found_url
             url = request.url
             # play.comcities.net හෝ main_stream.m3u8 ලින්ක් එක පමණක් තෝරාගැනීම
-            if ("comcities.net" in url and ".m3u8" in url) or "main_stream.m3u8" in url:
+            if ("index.m3u8 (trusl.com" in url and ".m3u8" in url) or "main_stream.m3u8" in url:
                 found_url = url
                 print(f"Captured target URL: {url}")
 
