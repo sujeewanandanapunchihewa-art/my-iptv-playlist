@@ -16,19 +16,21 @@ def get_comcities_m3u8():
         def handle_request(request):
             nonlocal found_url
             url = request.url
-            # play.comcities.net හෝ main_stream.m3u8 ලින්ක් එක පමණක් තෝරාගැනීම
-            if ("index.m3u8 (trusl.com" in url and ".m3u8" in url) or "main_stream.m3u8" in url:
+            # main_stream.m3u8?session=... ලින්ක් එකට ප්‍රමුඛතාවය දීම
+            if "comcities.net" in url and "main_stream.m3u8" in url:
                 found_url = url
                 print(f"Captured target URL: {url}")
+            elif not found_url and ("comcities.net" in url and ".m3u8" in url):
+                found_url = url
 
         page.on("request", handle_request)
 
         try:
             print(f"Opening {ITN_WEB_URL}...")
             page.goto(ITN_WEB_URL, wait_until="domcontentloaded", timeout=45000)
-            # වීඩියෝ ප්ලේයරය load වී m3u8 ඉල්ලීම යැවීමට තත්පර 12ක් පමණ රැඳී සිටීම
-            for _ in range(12):
-                if found_url:
+            # වීඩියෝ ප්ලේයරය load වී main_stream.m3u8 ඉල්ලීම යැවීමට තත්පර 15ක් පමණ රැඳී සිටීම
+            for _ in range(15):
+                if found_url and "main_stream.m3u8" in found_url:
                     break
                 page.wait_for_timeout(1000)
         except Exception as e:
@@ -45,14 +47,24 @@ if new_url:
         lines = f.readlines()
 
     updated = False
-    for i in range(len(lines) - 1):
+    for i in range(len(lines)):
         if CHANNEL_NAME in lines[i] and lines[i].startswith("#EXTINF"):
-            if lines[i + 1].strip() != new_url:
-                lines[i + 1] = new_url + "\n"
-                updated = True
-                print(f"Updated line {i + 2} in {M3U_FILE}")
-            else:
-                print("URL is already up to date.")
+            # #EXTVLCOPT වැනි '#' වලින් පටන් ගන්නා පේළි මඟහැර URL පේළිය සෙවීම
+            j = i + 1
+            while j < len(lines):
+                stripped = lines[j].strip()
+                if stripped.startswith("#EXTINF"):
+                    # ඊළඟ චැනල් එකට ආවොත් නතර කිරීම (URL එකක් හමු නොවුණි නම්)
+                    break
+                if stripped.startswith("http"):
+                    if stripped != new_url:
+                        lines[j] = new_url + "\n"
+                        updated = True
+                        print(f"Updated line {j + 1} in {M3U_FILE}")
+                    else:
+                        print("URL is already up to date.")
+                    break
+                j += 1
             break
 
     if updated:
