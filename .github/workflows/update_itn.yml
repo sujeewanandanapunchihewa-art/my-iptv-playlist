@@ -31,9 +31,11 @@ jobs:
 
       - name: Commit and push updated MY.m3u
         run: |
+          - name: Commit and push updated MY.m3u
+        run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add MY.m3u
           git commit -m "Auto-update ITN comcities stream URL" || exit 0
-          git pull --rebase origin main
+          git pull --rebase -X ours origin main
           git push
