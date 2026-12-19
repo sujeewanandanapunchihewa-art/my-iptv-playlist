@@ -62,7 +62,7 @@ https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8
 
 #EXTINF:-1 tvg-id="ITN.lk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH5Enmo-_lSIs_ge3UQGCTinPRpjxynBhOAlE-hcYazQ&s=10" group-title="Sri Lanka",ITN Sri Lanka
-https://play.comcities.net/n/XQfYMLvwNSmxixjQU554-Q/1797648218/live/itn/main_stream.m3u8?session=72f27757-68cf-4fd0-b5ae-90cdd317cc30
+https://play.comcities.net/n/x94ITEkH3rnoLo3rWtlETw/1797661962/live/itn/main_stream.m3u8?session=4f01a4fa-02ef-4b62-b011-d381eed0239c
 
 #EXTINF:-1 tvg-id="Sirasa Tv1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjZ6VPQfEvs_zgXhvPfVfs49GhaIrViYuzoPomsZgUJg&s=10" group-title="Sri Lanka",Sirasa Tv1
 https://d126jq6a1mo2v5.cloudfront.net/mtv-live/hls_transcoding/mtv-live-20260825-7xK9pQ/master.m3u8
