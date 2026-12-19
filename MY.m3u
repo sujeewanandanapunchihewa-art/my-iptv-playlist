@@ -268,13 +268,13 @@ https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 #EXTINF:-1 tvg-id="ITN.lk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH5Enmo-_lSIs_ge3UQGCTinPRpjxynBhOAlE-hcYazQ&s=10" group-title="Sri Lanka",ITN 2
 https://edge4-moblive.yuppcdn.net/transsd/smil:itn43.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ka"Sirasa" group-title="Sri Lanka"Sirasa TV
+#EXTINF:-1 tvg-id="ka"Sirasa" group-title="Sri Lanka",Sirasa TV
 https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
 
-#EXTINF:-1 tvg-id="Swarnavahini" group-title="Sri Lanka"Swarnavahini
+#EXTINF:-1 tvg-id="Swarnavahini" group-title="Sri Lanka",Swarnavahini
 https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
 
-#EXTINF:-1 tvg-id="TNL TV" group-title="Sri Lanka"TNL TV
+#EXTINF:-1 tvg-id="TNL TV" group-title="Sri Lanka",TNL TV
 https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
 
 #EXTINF:-1 tvg-id="Sirasa Tv1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjZ6VPQfEvs_zgXhvPfVfs49GhaIrViYuzoPomsZgUJg&s=10" group-title="Sri Lanka",Tv1
