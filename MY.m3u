@@ -249,7 +249,7 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://str001.peotv.lk/ndrm/live/itn/master.m3u8
 
 #EXTM3U
-#EXTINF:-1 tvg-id="ITN.lk"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH5Enmo-_lSIs_ge3UQGCTinPRpjxynBhOAlE-hcYazQ&s=10" tvg-name="ITN" group-title="Sri Lanka",ITN
+#EXTINF:-1 tvg-id="ITN.lk"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH5Enmo-_lSIs_ge3UQGCTinPRpjxynBhOAlE-hcYazQ&s=10" tvg-name="ITN 2" group-title="Sri Lanka",ITN
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:live-caching=10000
 #EXTVLCOPT:http-reconnect=true
@@ -265,10 +265,7 @@ https://str001.peotv.lk/ndrm/live/derana/master.m3u8
 #EXTINF:-1 tvg-id="Hiru Tv" tvg-logo="https://i.imgur.com/M66UqPB.png" group-title="Sri Lanka",Hiru Tv 2
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ITN.lk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH5Enmo-_lSIs_ge3UQGCTinPRpjxynBhOAlE-hcYazQ&s=10" group-title="Sri Lanka",ITN 2
-https://edge4-moblive.yuppcdn.net/transsd/smil:itn43.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="ka"Sirasa" group-title="Sri Lanka",Sirasa TV
+#EXTINF:-1 tvg-id="Sirasa" group-title="Sri Lanka",Sirasa TV
 https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
 
 #EXTINF:-1 tvg-id="Swarnavahini" group-title="Sri Lanka",Swarnavahini
