@@ -62,7 +62,7 @@ https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8
 
 #EXTINF:-1 tvg-id="ITN.lk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH5Enmo-_lSIs_ge3UQGCTinPRpjxynBhOAlE-hcYazQ&s=10" group-title="Sri Lanka",ITN Sri Lanka
-https://play.comcities.net/n/x94ITEkH3rnoLo3rWtlETw/1797661962/live/itn/main_stream.m3u8?session=4f01a4fa-02ef-4b62-b011-d381eed0239c
+https://play.comcities.net/n/XQfYMLvwNSmxixjQU554-Q/1797648218/live/itn/main_stream.m3u8?session=72f27757-68cf-4fd0-b5ae-90cdd317cc30
 
 #EXTINF:-1 tvg-id="Sirasa Tv1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjZ6VPQfEvs_zgXhvPfVfs49GhaIrViYuzoPomsZgUJg&s=10" group-title="Sri Lanka",Sirasa Tv1
 https://d126jq6a1mo2v5.cloudfront.net/mtv-live/hls_transcoding/mtv-live-20260825-7xK9pQ/master.m3u8
@@ -97,7 +97,7 @@ https://jmp2.uk/plu-5f4d878d3d19b30007d2e782.m3u8
 
 #EXTINF:-1 tvg-id="80sRewind.us@SD" tvg-logo="https://i.imgur.com/nkEeYfI.png" group-title="Movies",80s Rewind
 https://jmp2.uk/plu-5ca525b650be2571e3943c63.m3u8
-
+ 
 #EXTINF:-1 tvg-id="90sThrowback.us@SD" tvg-logo="https://i.imgur.com/KoGko6M.png" group-title="Movies",90s Throwback
 https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
 
@@ -250,7 +250,7 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://str001.peotv.lk/ndrm/live/itn/master.m3u8
 
 #EXTM3U
-#EXTINF:-1 tvg-id="ITN.lk" tvg-name="ITN" group-title="Sri Lanka",ITN
+#EXTINF:-1 tvg-id="ITN.lk"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH5Enmo-_lSIs_ge3UQGCTinPRpjxynBhOAlE-hcYazQ&s=10" tvg-name="ITN" group-title="Sri Lanka",ITN
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:live-caching=10000
 #EXTVLCOPT:http-reconnect=true
@@ -263,48 +263,26 @@ https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8
 #EXTINF:-1 tvg-id="" group-title="Sri Lanka",Derana TV
 https://str001.peotv.lk/ndrm/live/derana/master.m3u8
 
-
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"01. Charana TV
-https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8
-
 #EXTINF:-1 tvg-id="" group-title="Sri Lanka"02. Asia TV
 https://stream.asiatvnet.com/1/live/master.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"03. Channel Eye
+#EXTINF:-1 tvg-id="" group-title="Sri Lanka"Channel Eye
 https://edge4-moblive.yuppcdn.net/trans1sd/smil:nettv15.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"04. Hiru TV
+#EXTINF:-1 tvg-id="Hiru Tv" tvg-logo="https://i.imgur.com/M66UqPB.png" group-title="Sri Lanka",Hiru Tv 2
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"05. ITN
+#EXTINF:-1 tvg-id="ITN.lk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH5Enmo-_lSIs_ge3UQGCTinPRpjxynBhOAlE-hcYazQ&s=10" group-title="Sri Lanka",ITN 2
 https://edge4-moblive.yuppcdn.net/transsd/smil:itn43.smil/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"6. NDTV Lanka
-https://g4wlkqqwl23a-hls-live.5centscdn.com/NDTVLANKA/1ff5fa54d14c3ff6c6bd3918bbb7db5d.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="" group-title="Sri Lanka"Sirasa TV
+https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"07. Nethra TV
-https://edge3-moblive.yuppcdn.net/transsd/smil:chii02.smil/playlist.m3u8?dvr=
+#EXTINF:-1 tvg-id="" group-title="Sri Lanka"Swarnavahini
+https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"08. Rupavahini
-https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Sri Lanka"TNL TV
+https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
 
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"09. Shakthi TV
-https://edge4-moblive.yuppcdn.net/transsd/smil:saktv10.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"10. Sirasa TV
-https://edge2-moblive.yuppcdn.net/transsd/smil:sirtv09.smil/playlist.m3u8?dvr=
-
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"11. Siyatha TV
-https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"12. Swarnavahini
-https://jk3lz8xklw79-hls-live.5centscdn.com/live/6226f7cbe59e99a90b5cef6f94f966fd.sdp/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"13. TNL TV
-https://edge3-moblive.yuppcdn.net/transsd/smil:tnl12.smil/playlist.m3u8?dvr=
-
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka"14. TV1
+#EXTINF:-1 tvg-id="Sirasa Tv1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjZ6VPQfEvs_zgXhvPfVfs49GhaIrViYuzoPomsZgUJg&s=10" group-title="Sri Lanka",Tv1
 https://edge4-moblive.yuppcdn.net/trans1sd/smil:tv111.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka". Vasantham TV
-https://edge3-moblive.yuppcdn.net/trans1sd/smil:vatv07.smil/playlist.m3u8
