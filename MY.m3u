@@ -61,7 +61,7 @@ https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8
 
 #EXTINF:-1 tvg-id="ITN.lk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH5Enmo-_lSIs_ge3UQGCTinPRpjxynBhOAlE-hcYazQ&s=10" group-title="Sri Lanka",ITN Sri Lanka
-https://play.comcities.net/n/fp5AgJn-tLA7VILdV4Wq5A/1797864539/live/itn/main_stream.m3u8?session=469810e8-4b1b-411a-bd78-6c5d478b49b5
+https://play.comcities.net/n/WOQdovc-Q6J0Duf04vIGNA/1797836040/live/itn/main_stream.m3u8?session=14859609-1b29-4909-b6de-948d141181be
 
 #EXTINF:-1 tvg-id="Sirasa Tv1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjZ6VPQfEvs_zgXhvPfVfs49GhaIrViYuzoPomsZgUJg&s=10" group-title="Sri Lanka",Sirasa Tv1
 https://d126jq6a1mo2v5.cloudfront.net/mtv-live/hls_transcoding/mtv-live-20260825-7xK9pQ/master.m3u8
@@ -133,7 +133,7 @@ https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 #EXTINF:-1 tvg-id="That's 80s" tvg-logo="https://images.pluto.tv/channels/6490254fd2c47c00083a5743/colorLogoPNG_1771233599160.png" group-title="Music",That's 80s(1080p)
 https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5lKdaJwkW2dFiGQMXthZSCupWAEZNt1dkGDi88mObpjiNEmocB6WaT18&s=720&Height=540" tvg-logo="" group-title="Movies",AXN(1080p)
+#EXTINF:-1 tvg-id="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" tvg-logo="" group-title="Movies",AXN(1080p)
 http://170.83.16.50/AXN/index.m3u8
 
 #EXTINF:-1 tvg-id="PlutoTVHistory.us@US" tvg-logo="https://i.imgur.com/XkQD5kM.png" group-title="Documentary",Pluto TV History
@@ -274,9 +274,14 @@ https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
 #EXTINF:-1 tvg-id="TNL TV" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/TNL.png" group-title="Sri Lanka",TNL TV
 https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
 
+
 #EXTM3U
 #EXTINF:-1 group-title="Travel",Travel XP English
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
+
+#EXTM3U
+#EXTINF:-1 group-title="Movies",Cinevault 80s
+https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
 
 #EXTINF:-1 group-title="Movies",The Archive
 https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8
@@ -292,3 +297,20 @@ https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/" group-title="Martial Arts",NewTV 中国功夫 (China Kung Fu)
 https://epg.pw/stream/6c9d54cf76a2d2246f6ffca3c1bc194b5e23e716247f9b29a49279278188a1fb.m3u8
+
+#EXTINF:-1 tvg-id="ANTENNA70sMovies.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/70s/picon.png" group-title="Classic",ANTENNA 70s Movies
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNA80sMovies.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/80s/picon.png" group-title="Classic",ANTENNA 80s Movies
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNA2000sMovies.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/2000s/picon.png" group-title="Movies",ANTENNA 2000s Movies
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAChinaHongKong.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/kitay/picon.png" group-title="Movies",ANTENNA China & Hong Kong
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAMartialArts.ru@HD" tvg-logo="https://containercinema.b-cdn.net/ant-8e114372e7/antenna-channels/v1/boevye-iskusstva/picon.png" group-title="Movies",ANTENNA Martial Arts
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 tvg-id="EurovisionSport.uk@Europe" tvg-logo="https://images.ctfassets.net/2b1dkanupt14/1A1Z8Gcn2NkbJRzTjxuj6h/2c14436cdc5b78e746a256e9f0c11a70/eurovision-icon.png" group-title="Sports",Eurovision Sport (1080p)
+https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
+#EXTINF:-1 tvg-id="FashionTV.in@SD" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Fashion%20TV.png" group-title="Lifestyle",FashionTV (India) (576p)
+http://163.61.226.31:9981/stream/channelid/943090988?profile=pass
+#EXTINF:-1 tvg-id="KIX.hk@SD" tvg-logo="https://i.imgur.com/zWcUAdb.png" group-title="Movies",KIX (1080p)
+https://freem3u.xyz/api/live/play.m3u8?vid=9901
