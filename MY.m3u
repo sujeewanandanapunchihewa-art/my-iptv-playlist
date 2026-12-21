@@ -61,7 +61,7 @@ https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8
 
 #EXTINF:-1 tvg-id="ITN.lk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH5Enmo-_lSIs_ge3UQGCTinPRpjxynBhOAlE-hcYazQ&s=10" group-title="Sri Lanka",ITN Sri Lanka
-https://play.comcities.net/n/JA4ZPUhJnAQ-rkIDrcATng/1797850409/live/itn/main_stream.m3u8?session=d3a751c8-7ea3-4af7-b1cd-3c59f3ee62a8
+https://play.comcities.net/n/WOQdovc-Q6J0Duf04vIGNA/1797836040/live/itn/main_stream.m3u8?session=14859609-1b29-4909-b6de-948d141181be
 
 #EXTINF:-1 tvg-id="Sirasa Tv1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjZ6VPQfEvs_zgXhvPfVfs49GhaIrViYuzoPomsZgUJg&s=10" group-title="Sri Lanka",Sirasa Tv1
 https://d126jq6a1mo2v5.cloudfront.net/mtv-live/hls_transcoding/mtv-live-20260825-7xK9pQ/master.m3u8
@@ -268,38 +268,27 @@ https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 #EXTINF:-1 tvg-id="Sirasa" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Sirasa.png" group-title="Sri Lanka",Sirasa TV
 https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
 
-#EXTINF:-1 tvg-id="Swarnavahini" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Swarnawahini.png
-" group-title="Sri Lanka",Swarnavahini
+#EXTINF:-1 tvg-id="Swarnavahini" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Swarnawahini.png" group-title="Sri Lanka",Swarnavahini
 https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
 
-#EXTINF:-1 tvg-id="TNL TV" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/TNL.png
-" group-title="Sri Lanka",TNL TV
+#EXTINF:-1 tvg-id="TNL TV" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/TNL.png" group-title="Sri Lanka",TNL TV
 https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
-
 
 #EXTM3U
 #EXTINF:-1 group-title="Travel",Travel XP English
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
 
-#EXTM3U
-#EXTINF:-1 group-title="MOVIES",Cinevault 80s
-https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
-
-#EXTINF:-1 group-title="MOVIES",The Archive
+#EXTINF:-1 group-title="Movies",The Archive
 https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Fight Box.png
-" group-title="Martial Arts",FightBox HD
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Fight Box.png" group-title="Martial Arts",FightBox HD
 https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Glory Kickboxing.png
-" group-title="Martial Arts",Glory Kickboxing
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Glory Kickboxing.png" group-title="Martial Arts",Glory Kickboxing
 https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/
-" group-title="Martial Arts",ANTENNA Martial Arts
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/" group-title="Martial Arts",ANTENNA Martial Arts
 https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/
-" group-title="Martial Arts",NewTV 中国功夫 (China Kung Fu)
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/" group-title="Martial Arts",NewTV 中国功夫 (China Kung Fu)
 https://epg.pw/stream/6c9d54cf76a2d2246f6ffca3c1bc194b5e23e716247f9b29a49279278188a1fb.m3u8
