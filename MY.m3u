@@ -57,7 +57,7 @@ https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 #EXTINF:-1 tvg-id="Siyatha Tv" tvg-logo="https://i.imgur.com/9Zc8G7i.png" group-title="Sri Lanka",Siyatha Tv (576p)
 https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 
-#EXTINF:-1 tvg-id="Rupavahini.lk@SD" tvg-logo="https://i.imgur.com/vgHTfR0.png" group-title="Sri Lanka",Rupavahini (720p)
+#EXTINF:-1 tvg-id="Rupavahini.lk@SD" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Rupawahini.png" group-title="Sri Lanka",Rupavahini (720p)
 https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8
 
 #EXTINF:-1 tvg-id="ITN.lk" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH5Enmo-_lSIs_ge3UQGCTinPRpjxynBhOAlE-hcYazQ&s=10" group-title="Sri Lanka",ITN Sri Lanka
@@ -145,9 +145,6 @@ https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/677fb0b33a225c2
 #EXTINF:-1 tvg-id="6a6a16539547fd4fec08fa33" tvg-logo="https://images.pluto.tv/channels/6a6a16539547fd4fec08fa33/colorLogoPNG_1788172759074.png" group-title="United Kingdom",Pluto TV More 80's Action
 https://ipv4.pluto.tv/api/tn/video/playout/v2/stitch/hls/channel/6a6a16539547fd4fec08fa33/master.m3u8?advertisingId=&appName=web&appVersion=8.1.0&app_name=web&clientDeviceType=0&clientID=063aff82-f36f-11f1-8000-6045bdc9494e&clientModelNumber=1.0.0&country=GB&deviceDNT=false&deviceId=063aff82-f36f-11f1-8000-6045bdc9494e&deviceLat=51.5100&deviceLon=-0.0800&deviceMake=chrome&deviceModel=web&deviceType=web&deviceVersion=133.0.0&marketingRegion=GB&serverSideAds=false&sessionID=c9cac20e-f37f-11f1-834c-9603c8d6aeec&sid=c9cac20e-f37f-11f1-834c-9603c8d6aeec&userId=&jwt=eyJhbGciOiJIUzI1NiIsImtpZCI6IjVhMzQyZDZkLTgzOWMtNGU1Ny1iMTAxLWQxMGIwZmQ3ZTM2MSIsInR5cCI6IkpXVCJ9.eyJzZXNzaW9uSUQiOiJjOWNhYzIwZS1mMzdmLTExZjEtODM0Yy05NjAzYzhkNmFlZWMiLCJjbGllbnRJUCI6Ijg0LjE3LjUwLjE3MyIsImNpdHkiOiJMb25kb24iLCJwb3N0YWxDb2RlIjoiZWMybiAzYXIiLCJjb3VudHJ5IjoiR0IiLCJkbWEiOjAsImFjdGl2ZVJlZ2lvbiI6IkdCIiwiZGV2aWNlTGF0Ijo1MS41MDk5OTgzMjE1MzMyLCJkZXZpY2VMb24iOi0wLjA3OTk5OTk5ODIxMTg2MDY2LCJwcmVmZXJyZWRMYW5ndWFnZSI6ImVuIiwiZGV2aWNlVHlwZSI6IndlYiIsImRldmljZVZlcnNpb24iOiIxMzMuMC4wIiwiZGV2aWNlTWFrZSI6ImNocm9tZSIsImRldmljZU1vZGVsIjoid2ViIiwiYXBwTmFtZSI6IndlYiIsImFwcFZlcnNpb24iOiI4LjEuMCIsImNsaWVudElEIjoiMDYzYWZmODItZjM2Zi0xMWYxLTgwMDAtNjA0NWJkYzk0OTRlIiwiY21BdWRpZW5jZUlEIjoiIiwiaXNDbGllbnRETlQiOmZhbHNlLCJ1c2VySUQiOiIiLCJsb2dMZXZlbCI6IkRFRkFVTFQiLCJ0aW1lWm9uZSI6IkV1cm9wZS9Mb25kb24iLCJzZXJ2ZXJTaWRlQWRzIjpmYWxzZSwiZTJlQmVhY29ucyI6ZmFsc2UsImZlYXR1cmVzIjp7Im11bHRpUG9kQWRzIjp7ImNvaG9ydCI6IiIsImVuYWJsZWQiOnRydWV9LCJzdGl0Y2hlckRhc2hOZyI6eyJqaXRQYWNrIjoicmVwYWNrSml0LGRlY3J5cHQifSwic3RpdGNoZXJIbHNOZyI6eyJkZW11eGVkQXVkaW8iOiJqaXQifX0sImRybSI6eyJuYW1lIjoid2lkZXZpbmUiLCJsZXZlbCI6IkwzIn0sInNlc3Npb25TdGFydFRpbWUiOjE3OTY3ODY1NTk3MTAsImlzcyI6ImJvb3QucGx1dG8udHYiLCJzdWIiOiJwcmk6djE6cGx1dG86ZGV2aWNlczpHQjpNRFl6WVdabU9ESXRaak0yWmkweE1XWXhMVGd3TURBdE5qQTBOV0prWXprME9UUmwiLCJhdWQiOiIqLnBsdXRvLnR2IiwiZXhwIjoxNzk2ODcyOTYwLCJpYXQiOjE3OTY3ODY1NjAsImp0aSI6Ijg4ZGJkYTYzLTNkMGEtNDJhMC1hY2QzLWM5ZGEyMTZkYzJlMSJ9.7qhr2BsCiN4pUY0PTF6QRS2a3F4wEoVxLCLk8ujenFU&quality=720p&deviceMake=chrome&deviceType=web&deviceModel=web&deviceVersion=133.0.0&architecture=x86_64&buildVersion=1.0.0&includeExtendedEvents=true&masterJWTPassthrough=true
 
-#EXTINF:-1 tvg-id="60d35bcaf1ff4a00078af0a6" tvg-logo="https://images.pluto.tv/channels/60d35bcaf1ff4a00078af0a6/colorLogoPNG.png" group-title="News",Euronews
-https://cdn-euronews.akamaized.net/live/eds/euronews-en/25080/euronews-en.m3u8
-
 #EXTINF:-1 tvg-id="" tvg-logo="https://frontend-assets.clipsource.com/612dda2e469cb/dis-6130a93f81342/2021/09/23/614c5c44221ab_thumbnail.png?lock=720x540" group-title="Sports",Eurosports HD 1
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8
 
@@ -161,8 +158,6 @@ https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_5000.m3u8
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 #EXTINF:-1 tvg-name="NHK World-Japan" group-title="News",NHK World-Japan
 https://nhk.lls.pbs.org/index_1080p.m3u8
-#EXTINF:-1 tvg-name="Arirang TV" group-title="News",Arirang TV
-https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTN.cn@SD" group-title="News",CGTN
 https://english-livebkali.cgtn.com/live/encgtn.m3u8
 #EXTINF:-1 tvg-name="ABC News Live" group-title="News",ABC News Live
@@ -179,6 +174,8 @@ https://dai.google.com/linear/hls/event/Sid4xiTQTkCT1SLu6rjUSQ/master.m3u8
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="India Today" group-title="News",India Today
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+#EXTINF:-1 tvg-id="60d35bcaf1ff4a00078af0a6" tvg-logo="https://images.pluto.tv/channels/60d35bcaf1ff4a00078af0a6/colorLogoPNG.png" group-title="News",Euronews
+https://cdn-euronews.akamaized.net/live/eds/euronews-en/25080/euronews-en.m3u8
 #EXTINF:-1 tvg-name="Cheddar News" group-title="Business News",Cheddar News
 https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
 #EXTINF:-1 tvg-name="Bloomberg TV Europe" group-title="Business News",Bloomberg TV Europe
@@ -244,11 +241,15 @@ http://cdnua05.hls.tv/942/hls/8743361621b245838bee193c9ec28322/3987/stream.m3u8
 
 #EXTINF:-1 tvg-id="HistoryTV18.in" group-title="Documentary",History TV18 HD (English/Hindi)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/HistoryTV18HD.m3u8
+#EXTINF:-1 tvg-name="Arirang TV" group-title="Documentary",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Arirang TV" group-title="Documentary",Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-id="" group-title="Sri Lanka",ITN
 https://str001.peotv.lk/ndrm/live/itn/master.m3u8
 
-#EXTINF:-1 tvg-id="ITN.lk"tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH5Enmo-_lSIs_ge3UQGCTinPRpjxynBhOAlE-hcYazQ&s=10"tvg-name="ITN 2" group-title="Sri Lanka",ITN
+#EXTINF:-1 tvg-id="ITN.lk"tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/ITN.png"tvg-name="ITN 2" group-title="Sri Lanka",ITN
 #EXTVLCOPT:network-caching=10000
 #EXTVLCOPT:live-caching=10000
 #EXTVLCOPT:http-reconnect=true
@@ -258,31 +259,47 @@ tvg-logo=""
 #EXTINF:-1 tvg-id="" group-title="Sri Lanka",Charana Tv
 https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://github.com/sujeewanandanapunchihewa-art/my-iptv-playlist/blob/main/logos/Derana.png"group-title="Sri Lanka",Derana TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Derana.png"group-title="Sri Lanka",Derana TV
 https://str001.peotv.lk/ndrm/live/derana/master.m3u8
 
-#EXTINF:-1 tvg-id="Hiru Tv" tvg-logo="https://i.imgur.com/M66UqPB.png" group-title="Sri Lanka",Hiru Tv 2
+#EXTINF:-1 tvg-id="Hiru Tv" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Hiru.png" group-title="Sri Lanka",Hiru Tv 2
 https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Sirasa" tvg-logo="https://github.com/sujeewanandanapunchihewa-art/my-iptv-playlist/blob/main/logos/Sirasa.png" group-title="Sri Lanka",Sirasa TV
+#EXTINF:-1 tvg-id="Sirasa" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Sirasa.png" group-title="Sri Lanka",Sirasa TV
 https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
 
-#EXTINF:-1 tvg-id="Swarnavahini" tvg-logo="https://github.com/sujeewanandanapunchihewa-art/my-iptv-playlist/blob/main/logos/Swarnawahini.png" group-title="Sri Lanka",Swarnavahini
+#EXTINF:-1 tvg-id="Swarnavahini" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Swarnawahini.png
+" group-title="Sri Lanka",Swarnavahini
 https://str001.peotv.lk/ndrm/live/swarnawahini/master.m3u8
 
-#EXTINF:-1 tvg-id="TNL TV" tvg-logo="https://github.com/sujeewanandanapunchihewa-art/my-iptv-playlist/blob/main/logos/TNL.png" group-title="Sri Lanka",TNL TV
+#EXTINF:-1 tvg-id="TNL TV" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/TNL.png
+" group-title="Sri Lanka",TNL TV
 https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
 
-#EXTINF:-1 tvg-id="Sirasa Tv1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjZ6VPQfEvs_zgXhvPfVfs49GhaIrViYuzoPomsZgUJg&s=10" group-title="Sri Lanka",Tv1
-https://edge4-moblive.yuppcdn.net/trans1sd/smil:tv111.smil/playlist.m3u8
 
 #EXTM3U
 #EXTINF:-1 group-title="Travel",Travel XP English
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
 
 #EXTM3U
-#EXTINF:-1 group-title="80s MOVIES",Cinevault 80s
+#EXTINF:-1 group-title="MOVIES",Cinevault 80s
 https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
 
-#EXTINF:-1 group-title="CLASSIC MOVIES",The Archive
+#EXTINF:-1 group-title="MOVIES",The Archive
 https://linear-1080.frequency.stream/dist/cineverse/1080/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Fight Box.png
+" group-title="Martial Arts",FightBox HD
+https://nosignal1.antenaplay.ro/hls/fightbox-hd/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Glory Kickboxing.png
+" group-title="Martial Arts",Glory Kickboxing
+https://6f972d29.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0dsb3J5S2lja2JveGluZ19ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/
+" group-title="Martial Arts",ANTENNA Martial Arts
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/
+" group-title="Martial Arts",NewTV 中国功夫 (China Kung Fu)
+https://epg.pw/stream/6c9d54cf76a2d2246f6ffca3c1bc194b5e23e716247f9b29a49279278188a1fb.m3u8
