@@ -211,6 +211,19 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.
 
 #EXTINF:-1 tvg-id="m2oTV.it@SD" group-title="Music",m2o TV
 https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC156R/playlist.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-name="Animal Planet US 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Animal_Planet_logo.svg/512px-Animal_Planet_logo.svg.png" group-title="Documentary",Animal Planet US 1
+http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+
+#EXTINF:-1 tvg-id="AnimalPlanet.us" tvg-name="Animal Planet US 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Animal_Planet_logo.svg/512px-Animal_Planet_logo.svg.png" group-title="Documentary",Animal Planet US 2
+http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+
+#EXTINF:-1 tvg-id="AnimalPlanet.uk" tvg-name="Animal Planet UK" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Animal_Planet_logo.svg/512px-Animal_Planet_logo.svg.png" group-title="Documentary",Animal Planet UK
+http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
+
+#EXTINF:-1 tvg-id="NatGeoWild.us" tvg-name="Nat Geo Wild US" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Nat_Geo_Wild_logo.svg/512px-Nat_Geo_Wild_logo.svg.png" group-title="Documentary",Nat Geo Wild US
+http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" group-title="Documentary",CGTN Documentary
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
