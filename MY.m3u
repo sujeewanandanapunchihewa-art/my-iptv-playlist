@@ -95,6 +95,9 @@ http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
 
 #EXTINF:-1 tvg-name="History 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/History2_logo.svg/512px-History2_logo.svg.png" 
 
+#EXTINF:-1 tvg-name="Viasat Explore" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/Viasat_Explore_logo.png" group-title="Documentary",Viasat Explore
+http://88.212.15.29/live/test_viasat_explore_atk_tv/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Animal Planet Bulgaria" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6e/Animal_Planet_logo.svg" group-title="Documentary",Animal Planet Bulgaria
 http://213.91.179.28:8000/play/a05r
 #EXTINF:-1 tvg-id="NationalGeographicWild.ro@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="Documentary",National Geographic Wild (Romania) HD (1080i)
