@@ -101,6 +101,8 @@ http://88.212.15.29/live/test_viasat_explore_atk_tv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Love Nature English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/9/9b/Love_Nature_logo.svg/512px-Love_Nature_logo.svg.png" group-title="Documentary",Love Nature English
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+#EXTINF:-1 tvg-name="WildEarth English" tvg-logo="https://wildearth.tv/favicon.ico" group-title="Documentary",WildEarth English
+https://wildearth-ono.amagi.tv/playlist/amg01290-wildearth-oando/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Animal Planet Bulgaria" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6e/Animal_Planet_logo.svg" group-title="Documentary",Animal Planet Bulgaria
 http://213.91.179.28:8000/play/a05r
