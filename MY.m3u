@@ -93,10 +93,14 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 #EXTINF:-1 tvg-name="History English 360p" group-title="Documentary",History English
 http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
 
-#EXTINF:-1 tvg-name="History 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/History2_logo.svg/512px-History2_logo.svg.png" 
+#EXTINF:-1 tvg-name="History 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/History2_logo.svg/512px-History2_logo.svg.png" group-title="Documentary",History 2
+http://138.121.15.230:9002/HISTORY-2/index.m3u8
 
 #EXTINF:-1 tvg-name="Viasat Explore" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/Viasat_Explore_logo.png" group-title="Documentary",Viasat Explore
 http://88.212.15.29/live/test_viasat_explore_atk_tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Love Nature English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/9/9b/Love_Nature_logo.svg/512px-Love_Nature_logo.svg.png" group-title="Documentary",Love Nature English
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 
 #EXTINF:-1 tvg-name="Animal Planet Bulgaria" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6e/Animal_Planet_logo.svg" group-title="Documentary",Animal Planet Bulgaria
 http://213.91.179.28:8000/play/a05r
