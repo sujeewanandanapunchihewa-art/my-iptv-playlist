@@ -362,3 +362,14 @@ https://streams.tangotv.in/9XM/ORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-id="NatGeoWild" tvg-name="Nat Geo Wild English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6e/Nat_Geo_Wild_logo.svg" group-title="Documentary",Nat Geo Wild English
 https://amg00426-littledotstudio-realwildnz-samsungnz-wz0bm.amagi.tv/playlist/amg00426-littledotstudio-realwildnz-samsungnz/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Cinevault Westerns" group-title="Classic Movies",Cinevault Westerns
+https://gsn-cinevault-westerns-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Cinevault 80s" group-title="Classic Movies",Cinevault 80s
+https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Classic Cinema" group-title="Classic Movies",Classic Cinema
+https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
+#EXTINF:-1 tvg-name="Kung Fu English" group-title="Kung Fu & Martial Arts",Kung Fu English
+https://streams2.sofast.tv/ptnr-yupptv/title-KUNG-FU-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/06862a07-6a92-4b4d-abc3-5fea131713b5/manifest.m3u8
+#EXTINF:-1 tvg-name="Best Action TV" group-title="Action & Martial Arts",Best Action TV
+https://streams2.sofast.tv/ptnr-yupptv/title-BEST_ACTION_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9a4a5412-ca99-48d3-9013-d1811b95b9d2/manifest.m3u8
