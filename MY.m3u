@@ -3,10 +3,6 @@
 https://streams.tangotv.in/9XM/ORIGIN/index.m3u8
 #EXTINF:-1 tvg-id="B4UMusic.in" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" group-title="Music",B4U 
 https://fta.ektv.in/live/157/master.m3u8
-#EXTINF:-1 tvg-id="B4UMusic.in" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" group-title="Music",B4U Music (1080p)
-https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="B4UMusic.in" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" group-title="Music",B4U Music (1080p)
-https://fta.ektv.in/live/157/master.m3u8
 #EXTINF:-1 tvg-id="EpicMusic.in@Digital" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHOWBOX/images/LOGO_HD/image.png" group-title="Music",Epic Music Digital (1080p)
 https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8
 #EXTINF:-1 tvg-id="EpicMusic.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SHOWBOX/images/LOGO_HD/image.png" group-title="Music",Epic Music (576p)
@@ -23,13 +19,10 @@ https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="MusicIndia" tvg-name="Music" tvg-logo="https://i.imgur.com/LOGO.png" group-title="Music",Music India 1
 https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
-#EXTINF:-1 tvg-id="MusicIndia" tvg-name="Music India" tvg-logo="https://i.imgur.com/LOGO.png" group-title="Music",Music India 2
-https://mumt05.tangotv.in/87NeALx2MUSICINDIA/index.m3u8
 #EXTINF:-1 tvg-id="Mastiii.in" tvg-name="Mastiii TV" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Mastiii.png?width=300" group-title="Music",Mastiii TV
 https://mumbai-edge.smartplaytv.in/MastiMusic/index.m3u8
 #EXTINF:-1 tvg-id="E24.in" tvg-name="E24" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_E24/images/LOGO_HD/image.png" group-title="Music",E24 1
 https://mumt04.tangotv.in/m18aqlK4E24/index.m3u8
-#EXTINF:-1 tvg-id="E24.in" tvg-name="E24" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_E24/images/LOGO_HD/image.png" group-title="Music",E24 2
 https://fta.ektv.in/live/159/master.m3u8
 #EXTINF:-1 tvg-id="That's 80s" tvg-logo="https://images.pluto.tv/channels/6490254fd2c47c00083a5743/colorLogoPNG_1771233599160.png" group-title="Music",That's 80s(1080p)
 https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
@@ -54,8 +47,6 @@ https://d1cj21il6keqa2.cloudfront.net/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Vevo90s.us@SD" group-title="Music",Vevo 90s
 https://d29u7uq3k6xqk0.cloudfront.net/Vevo_90s.m3u8
-#EXTINF:-1 tvg-id="9XM.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png" group-title="Music",9XM (1080p)
-https://wiselp.wiseplayout.com/9XM/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://vidmind-blizzard-images.s3.amazonaws.com/f0d790db-7848-435c-b6ce-9d9df6a314f7.png?lock=720x540" group-title="Music",4 Ever Music 
 http://cdnua05.hls.tv/942/hls/8743361621b245838bee193c9ec28322/3987/stream.m3u8
 
@@ -67,8 +58,6 @@ https://amg00861-amg00861c10-rakuten-uk-3152.playouts.now.amagi.tv/playlist.m3u8
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 #EXTINF:-1 group-title="Travel",Travel XP English
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8
-#EXTINF:-1 group-title="Travel",Travel XP
-https://c2c87c32898e4b07b267ee9b5360b544.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-gb_TravelXP/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Aljazeera" tvg-logo="https://thumb.wikimedia.org/wikipedia/en/thumb/f/f2/Aljazeera_eng.svg/1280px-Aljazeera_eng.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail?lock=720x540" group-title="News",Al Jazeera (1080p)
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
@@ -94,17 +83,15 @@ https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
 https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
 #EXTINF:-1 tvg-id="60d35bcaf1ff4a00078af0a6" tvg-logo="https://images.pluto.tv/channels/60d35bcaf1ff4a00078af0a6/colorLogoPNG.png" group-title="News",Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-en/25080/euronews-en.m3u8
+#EXTINF:-1 tvg-name="AccuWeather NOW" group-title="Weather",AccuWeather NOW
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
+#EXTINF:-1 tvg-name="Fox Weather" group-title="Weather",Fox Weather
+https://247wlive.foxweather.com/stream/index.m3u8
 
 #EXTINF:-1 tvg-name="Bloomberg TV US" group-title="Business News",Bloomberg TV US
 https://bloomberg.com/media-manifest/streams/us.m3u8
 #EXTINF:-1 tvg-name="Cheddar News" group-title="Business News",Cheddar News
 https://hls.livecdn.io/cheddar.com/cheddar/playlist.m3u8
-#EXTINF:-1 tvg-name="Bloomberg TV Europe" group-title="Business News",Bloomberg TV Europe
-https://bloomberg.com/media-manifest/streams/eu.m3u8
-#EXTINF:-1 tvg-name="AccuWeather NOW" group-title="Weather",AccuWeather NOW
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8
-#EXTINF:-1 tvg-name="Fox Weather" group-title="Weather",Fox Weather
-https://247wlive.foxweather.com/stream/index.m3u8
 
 #EXTINF:-1 tvg-id="LoveThePlanet.es@EN" tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="Documentary",Love The Planet (1080p)
 https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
@@ -114,8 +101,6 @@ https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
 https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
 #EXTINF:-1 tvg-id="AdventureEarth.de@SD" tvg-logo="https://d3b6luslimvglo.cloudfront.net/images/79/rlaxximages/channels-rescaled/icon-white/adventureearth_white.png" group-title="Documentary",Adventure Earth (1080p)
 https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
-#EXTINF:-1 tvg-name="History English 360p" group-title="Documentary",History English
-http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
 #EXTINF:-1 tvg-name="History 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/History2_logo.svg/512px-History2_logo.svg.png" group-title="Documentary",History 2
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-name="Viasat Explore" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/4b/Viasat_Explore_logo.png" group-title="Documentary",Viasat Explore
@@ -134,8 +119,6 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" group-title="Documentary",CGTN Documentary
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
-#EXTINF:-1 tvg-id="PlutoTVHistory.us@US" tvg-logo="https://i.imgur.com/XkQD5kM.png" group-title="Documentary",Pluto TV History
-https://jmp2.uk/plu-5a4d35dfa5c02e717a234f86.m3u8
 #EXTINF:-1 tvg-id="CNAOriginals.sg@SD" group-title="Documentary",CNA Originals
 https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="DiscoveringChina.cn@SD" group-title="Documentary",Discovering China 发现中国
@@ -144,8 +127,6 @@ https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca@SD" group-title="Documentary",NatureTime
 https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="LoveThePlanet.es@EN" group-title="Documentary",Love The Planet
-https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
 #EXTINF:-1 tvg-name="Animal Planet Bulgaria" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6e/Animal_Planet_logo.svg" group-title="Documentary",Animal Planet Bulgaria
 http://213.91.179.28:8000/play/a05r
 #EXTINF:-1 tvg-id="NatGeoWild" tvg-name="Nat Geo Wild English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6e/Nat_Geo_Wild_logo.svg" group-title="Documentary",Nat Geo Wild English
@@ -272,12 +253,10 @@ https://rtmp01.voaplus.com/hls/6x6ik312qk4grfxocfcv.m3u8
 https://rpn.bozztv.com/slrclive/slrc/slrclive/index.m3u8
 #EXTINF:-1 tvg-id="Sirasa Tv1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjZ6VPQfEvs_zgXhvPfVfs49GhaIrViYuzoPomsZgUJg&s=10" group-title="Sri Lanka",Sirasa Tv1
 https://d126jq6a1mo2v5.cloudfront.net/mtv-live/hls_transcoding/mtv-live-20260825-7xK9pQ/master.m3u8
-#EXTINF:-1 tvg-id="" group-title="Sri Lanka",ITN
+#EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/ITN.png"group-title="Sri Lanka",ITN
 https://str001.peotv.lk/ndrm/live/itn/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Derana.png"group-title="Sri Lanka",Derana TV
 https://str001.peotv.lk/ndrm/live/derana/master.m3u8
-#EXTINF:-1 tvg-id="Hiru Tv" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Hiru.png" group-title="Sri Lanka",Hiru Tv 2
-https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 #EXTINF:-1 tvg-id="Sirasa" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Sirasa.png" group-title="Sri Lanka",Sirasa TV
 https://str001.peotv.lk/ndrm/live/sirasa/master.m3u8
 #EXTINF:-1 tvg-id="Swarnavahini" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Swarnawahini.png" group-title="Sri Lanka",Swarnavahini
@@ -316,7 +295,7 @@ https://c63d8cbd.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2
 #EXTINF:-1 tvg-logo="https://d2rx6itp6voihr.cloudfront.net/Images/S3/WE_LOGO_LIGHT_LGPlus_V2.png" group-title="Test",1568 wildearth
 https://wildearth-lg.amagi.tv/hls/amagi_hls_data_wildearth-wildearth-lgAA/CDN/master.m3u8?ads.deviceid=[DEVICE_ID]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.lat=[LMT]&ads.donotsell=[DNS]&ads.ua=[UA]&ads.ip=[IP]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.country=[COUNTRY]&ads.usprivacy=[US_PRIVACY]&ads.appstoreurl=[APP_STOREURL]&ads.bundleid=[APP_BUNDLE]&ads.appname=[APP_NAME]&ads.appversion=[APP_VERSION]&ads.devicetype=[DEVICE_TYPE]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.coppa=0&ads.targetad=[TARGETAD_ALLOWED]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.dmake=[DEVICE_MAKE]
 
-#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99984059/400x200.png?type=white_cropped", group-title="Test"1805 He-Man & Masters Of The Universe
+#EXTINF:-1 tvg-logo="https://image.xumo.com/v1/channels/channel/99984059/400x200.png?type=white_cropped", group-title="Test",1805 He-Man & Masters Of The Universe
 https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?includeAssetTags=true&ads.xumo_channelId=99984059&ads.xumo_streamId=99984059&ads.channelId=99984059&ads.ad_tag_id=40090&ads.csid=lgchannels_uk_hemanandmastersoftheuniverse_ssai&ads.channelName=NBCUUK&ads.xumo_contentName=NBCUUK&ads.xumo_contentId=3913&ads.xumo_providerName=NBCUUK&ads.xumo_providerId=3913&ads.content_category=IAB1-7&ads.content_genre=Entertainment,Family,GV&ads.content_language=en&ads.content_rating=tv-pg&ads.coppa=0&ads.livestream=0&ads.prodq=1&aws.brightLineAdSignalingEnabled=true&ads.did=[IFA]&ads.lmt=[LMT]&ads.dnt=[DNS]&ads.us_privacy=[US_PRIVACY]&ads.gdpr=[GDPR]&ads.gdpr_consent=[GDPR_CONSENT]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.country=[COUNTRY]&ads.fck=[FCK]&ads.viewsize=[VIEWSIZE]&ads.givn=[NONCE]&ads.app_name=[APP_NAME]&ads.app_bundle=[APP_BUNDLE]&ads.app_storeurl=[APP_STOREURL]
 
 #EXTINF:-1 tvg-logo="https://d3ia204y3aqvyv.cloudfront.net/HITUK/XITE_Hits_LG_Rebrand/Logo_XITE_Hits.png", group-title="Test",1923 XITE Hits
@@ -324,3 +303,18 @@ https://xite-hitsuk-lg.amagi.tv/hls/amagi_hls_data_xiteAAAAA-xite-hitsuk-lg/CDN/
 
 #EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/logo-2-1/22818b28-e855-4ff0-9e6b-be09cf89fb05-width400-height200.png" group-title="Test",1985 Euronews LIVE
 https://euronews-live-eng-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6503-restreaming/bitok/eyJzdGlkIjoiMTUwYjdjZDMtMTMyYi00MzE4LWJhZWUtMmVhNGRiNzVlODhjIiwibWt0IjoidWsiLCJjaCI6NjUwMywicHRmIjoyfQ==/live/eds/euronews-en/26031/euronews-en.m3u8?ads.market=uk&ads.platform=lg_channelplus&channel_id=6503&disable_subtitles=true&tenant_identifier=rtv
+
+
+#EXTINF:-1 tvg-id="B4UMusic.in" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" group-title="Extra",B4U Music (1080p)
+https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
+#EXTINF:-1 tvg-id="B4UMusic.in" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" group-title="Extra",B4U Music (1080p)
+https://fta.ektv.in/live/157/master.m3u8
+#EXTINF:-1 tvg-id="MusicIndia" tvg-name="Music India" tvg-logo="https://i.imgur.com/LOGO.png" group-title="Extra",Music India 2
+https://mumt05.tangotv.in/87NeALx2MUSICINDIA/index.m3u8
+#EXTINF:-1 tvg-id="E24.in" tvg-name="E24" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_E24/images/LOGO_HD/image.png" group-title="Extra",E24 2
+#EXTINF:-1 tvg-id="9XM.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_9XM/images/LOGO_HD/image.png" group-title="Extra",9XM (1080p)
+https://wiselp.wiseplayout.com/9XM/master.m3u8
+#EXTINF:-1 group-title="Extra",Travel XP
+https://c2c87c32898e4b07b267ee9b5360b544.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-gb_TravelXP/playlist.m3u8
+#EXTINF:-1 tvg-id="Hiru Tv" tvg-logo="https://raw.githubusercontent.com/sujeewanandanapunchihewa-art/my-iptv-playlist/main/logos/Hiru.png" group-title="Extra",Hiru Tv 2
+https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
