@@ -303,7 +303,42 @@ https://xite-hitsuk-lg.amagi.tv/hls/amagi_hls_data_xiteAAAAA-xite-hitsuk-lg/CDN/
 
 #EXTINF:-1 tvg-logo="https://images-0.rakuten.tv/storage/global-live-channel/translation/logo-2-1/22818b28-e855-4ff0-9e6b-be09cf89fb05-width400-height200.png" group-title="Test",1985 Euronews LIVE
 https://euronews-live-eng-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-hls-aes128-rtv-6503-restreaming/bitok/eyJzdGlkIjoiMTUwYjdjZDMtMTMyYi00MzE4LWJhZWUtMmVhNGRiNzVlODhjIiwibWt0IjoidWsiLCJjaCI6NjUwMywicHRmIjoyfQ==/live/eds/euronews-en/26031/euronews-en.m3u8?ads.market=uk&ads.platform=lg_channelplus&channel_id=6503&disable_subtitles=true&tenant_identifier=rtv
-
+#EXTINF:-1 tvg-id="televisionjamaicasports.jm" tvg-name="LATIN-CAR| TVJ SPORTS JAMAICA HD" tvg-logo="https://lo1.in/car/tjsp.png" group-title="TEST",LATIN-CAR| TVJ SPORTS JAMAICA HD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1410761
+#EXTINF:-1 tvg-id="" tvg-name="LATIN-CAR| RUSH SPORTS" tvg-logo="https://lo1.in/car/rusp.png" group-title="TEST",LATIN-CAR| RUSH SPORTS
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1410769
+#EXTINF:-1 tvg-id="skysport1.nz" tvg-name="ASIA-NZ| SKY SPORT 1 4K" tvg-logo="https://lo1.in/ger/skysph.png" group-title="TEST",ASIA-NZ| SKY SPORT 1 4K
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1412271
+#EXTINF:-1 tvg-id="skysport2.nz" tvg-name="ASIA-NZ| SKY SPORT 1 HD" tvg-logo="https://lo1.in/ger/skysph.png" group-title="TEST",ASIA-NZ| SKY SPORT 1 HD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1410928
+#EXTINF:-1 tvg-id="foxsports501.au" tvg-name="ASIA-AU| FOX SPORTS 501 HD" tvg-logo="https://lo1.in/aust/fxsp501.png" group-title="TEST",ASIA-AU| FOX SPORTS 501 HD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1470704
+#EXTINF:-1 tvg-id="" tvg-name="ASIA-AU| FOX SPORTS 505 HD" tvg-logo="https://lo1.in/aust/fxsp505.png" group-title="TEST",ASIA-AU| FOX SPORTS 505 HD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1470705
+#EXTINF:-1 tvg-id="foxsports503hd.au" tvg-name="ASIA-AU| FOX SPORTS 503 HD" tvg-logo="https://lo1.in/aust/fxsp503.png" group-title="TEST",ASIA-AU| FOX SPORTS 503 HD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1470707
+#EXTINF:-1 tvg-id="sports18.in" tvg-name="ASIA-IN| SPORTS 18 FHD" tvg-logo="https://lo1.in/ind/flg.png" group-title="TEST",ASIA-IN| SPORTS 18 FHD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1410911
+#EXTINF:-1 tvg-id="starsports1hdhindi.in" tvg-name="ASIA-IN| STAR SPORTS 1 HINDI FHD" tvg-logo="https://lo1.in/ind/strsp1hnd.png" group-title="TEST",ASIA-IN| STAR SPORTS 1 HINDI FHD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1470716
+#EXTINF:-1 tvg-id="starsports2hd.in" tvg-name="ASIA-IN| STAR SPORTS 2 FHD" tvg-logo="https://lo1.in/ind/starsp2.png" group-title="TEST",ASIA-IN| STAR SPORTS 2 FHD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1470717
+#EXTINF:-1 tvg-id="starsports3.in" tvg-name="ASIA-IN| STAR SPORTS 3 HD" tvg-logo="https://lo1.in/ind/strsp3.png" group-title="TEST",ASIA-IN| STAR SPORTS 3 HD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1470718
+#EXTINF:-1 tvg-id="starsportsselecthd2.in" tvg-name="ASIA-IN| STAR SPORTS SELECT 2  FHD" tvg-logo="https://lo1.in/ind/strsps2.png" group-title="TEST",ASIA-IN| STAR SPORTS SELECT 2  FHD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1470720
+#EXTINF:-1 tvg-id="" tvg-name="ASIA-IN| Hub Sports 4" tvg-logo="https://lo1.in/ind/Hub Sports 4.png" group-title="TEST",ASIA-IN| Hub Sports 4
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1470714
+#EXTINF:-1 tvg-id="" tvg-name="ASIA-IN| Hub Sports 5" tvg-logo="https://lo1.in/ind/flg.png" group-title="TEST",ASIA-IN| Hub Sports 5
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1470715
+#EXTINF:-1 tvg-id="" tvg-name="ASIA-PK| A SPORTS FHD" tvg-logo="https://lo1.in/pk/asp.png" group-title="TEST",ASIA-PK| A SPORTS FHD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1410913
+#EXTINF:-1 tvg-id="ptvsports.pk" tvg-name="ASIA-PK| PTV SPORTS HD" tvg-logo="https://lo1.in/pk/ps.png" group-title="TEST",ASIA-PK| PTV SPORTS HD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1410914
+#EXTINF:-1 tvg-id="" tvg-name="ASIA-PK| TEN SPORTS FHD" tvg-logo="https://lo1.in/pk/tn.png" group-title="TEST",ASIA-PK| TEN SPORTS FHD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1470726
+#EXTINF:-1 tvg-id="" tvg-name="OL-NZ| SKY SPORT 9" tvg-logo="https://lo1.in/ger/skysph.png" group-title="TEST",OL-NZ| SKY SPORT 9
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1336791
 
 #EXTINF:-1 tvg-id="B4UMusic.in" tvg-logo="https://dtil.tmsimg.com/assets/s158141_ld_h15_aa.png?lock=720x540" group-title="Extra",B4U Music (1080p)
 https://streams.tangotv.in/B4UMUSIC/ORIGIN/index.m3u8
