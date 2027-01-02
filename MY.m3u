@@ -266,6 +266,8 @@ https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
 #EXTINF:-1 tvg-id="" group-title="Sri Lanka",Charana Tv
 https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-name="24/7-EN - ARNOLD SCHWARZENEGGER MOVIES" tvg-logo="https://lo1.in/FCB/247.png" group-title="Test",24/7-EN - ARNOLD SCHWARZENEGGER MOVIES
+#EXTINF:-1 tvg-id="" tvg-name="24/7-EN - JACKIE CHAN MOVIES" tvg-logo="https://lo1.in/FCB/247.png" group-title="Test",24/7-EN - JACKIE CHAN MOVIES
 #EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/sony/channels/EN_LG_FAST_ActionHits_ChannelLogo_Horizontal.png" group-title="Test",1105 Sony One | Action HITS
 https://89514e758f814907be6d14bbc0aa66b7.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-800-UK-SONYONEACTIONHITS-LG_UK/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/sony/channels/EN_LG_FAST_ComedyHits_ChannelLogo_Horizontal.png" group-title="Test",1106 Sony One | Comedy HITS
@@ -368,3 +370,435 @@ http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1412271
 http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1410928
 #EXTINF:-1 tvg-id="skysport2.nz" tvg-name="ASIA-NZ| SKY SPORT 2 HD" tvg-logo="https://lo1.in/ger/skysph.png" group-title="Extra",ASIA-NZ| SKY SPORT 2 HD
 http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1410929
+
+#EXTINF:-1 tvg-id="skysportscricket.uk" tvg-name="UK| SKY SPORTS CRICKET" tvg-logo="https://lo1.in/uk/skyspcrk0.png" group-title="UK",UK| SKY SPORTS CRICKET
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481175
+#EXTINF:-1 tvg-id="willowcricket.us" tvg-name="UK-CA| WILLOW CRICKET" tvg-logo="https://lo1.in/ca/wilowcrkt.png" group-title="UK",UK-CA| WILLOW CRICKET
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481176
+#EXTINF:-1 tvg-id="" tvg-name="UK-CA| WILLOW EXTRA" tvg-logo="https://lo1.in/ca/wilowext.png" group-title="UK",UK-CA| WILLOW EXTRA
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481177
+#EXTINF:-1 tvg-id="" tvg-name="UK-CA| ATN CRICKET PLUS" tvg-logo="https://lo1.in/ca/atn.png" group-title="UK",UK-CA| ATN CRICKET PLUS
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481178
+#EXTINF:-1 tvg-id="" tvg-name="UK-MY| ASTRO CRICKET" tvg-logo="https://lo1.in/MALAY/astroaur.png" group-title="UK",UK-MY| ASTRO CRICKET
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481179
+#EXTINF:-1 tvg-id="supersportcricket.za" tvg-name="UK-DSTV| SUPER SPORT CRICKET" tvg-logo="https://lo1.in/af/sprspcrick.png" group-title="UK",UK-DSTV| SUPER SPORT CRICKET
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481180
+#EXTINF:-1 tvg-id="starsports1hdhindi.in" tvg-name="UK-IN| STAR SPORTS 1 HINDI" tvg-logo="https://lo1.in/ind/strsp1hnd.png" group-title="UK",UK-IN| STAR SPORTS 1 HINDI
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481181
+#EXTINF:-1 tvg-id="starsports1.in" tvg-name="UK-IN| STAR SPORTS 1" tvg-logo="https://lo1.in/ind/starsp1.png" group-title="UK",UK-IN| STAR SPORTS 1
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481182
+#EXTINF:-1 tvg-id="starsports2hd.in" tvg-name="UK-IN| STAR SPORTS 2" tvg-logo="https://lo1.in/ind/starsp2.png" group-title="UK",UK-IN| STAR SPORTS 2
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481183
+#EXTINF:-1 tvg-id="starsports3.in" tvg-name="UK-IN| STAR SPORTS 3" tvg-logo="https://lo1.in/ind/strsp3.png" group-title="UK",UK-IN| STAR SPORTS 3
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481184
+#EXTINF:-1 tvg-id="starsportsselect1hd.in" tvg-name="UK-IN| STAR SPORTS SELECT 1" tvg-logo="https://lo1.in/ind/strsps1.png" group-title="UK",UK-IN| STAR SPORTS SELECT 1
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481185
+#EXTINF:-1 tvg-id="starsportsselecthd2.in" tvg-name="UK-IN| STAR SPORTS SELECT 2" tvg-logo="https://lo1.in/ind/strsps2.png" group-title="UK",UK-IN| STAR SPORTS SELECT 2
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481186
+#EXTINF:-1 tvg-id="starsports1.in" tvg-name="UK-IN| STAR SPORTS 1 TAMIL" tvg-logo="https://lo1.in/ind/strsp1t.png" group-title="UK",UK-IN| STAR SPORTS 1 TAMIL
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481187
+#EXTINF:-1 tvg-id="" tvg-name="UK-IN| STAR SPORTS 2 TAMIL" tvg-logo="https://lo1.in/ind/starsp2.png" group-title="UK",UK-IN| STAR SPORTS 2 TAMIL
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481188
+#EXTINF:-1 tvg-id="starsports1hd.in" tvg-name="UK-IN| STAR SPORTS 1 KANNADA" tvg-logo="https://lo1.in/ind/strsp1k.png" group-title="UK",UK-IN| STAR SPORTS 1 KANNADA
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481189
+#EXTINF:-1 tvg-id="" tvg-name="UK-IN| STAR SPORTS 1 TELUGU" tvg-logo="https://lo1.in/ind/flg.png" group-title="UK",UK-IN| STAR SPORTS 1 TELUGU
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481190
+#EXTINF:-1 tvg-id="sonyten1hd.in" tvg-name="UK-IN| SONY TEN 1" tvg-logo="https://lo1.in/ind/snytn1.png" group-title="UK",UK-IN| SONY TEN 1
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481191
+#EXTINF:-1 tvg-id="sonyten2hd.in" tvg-name="UK-IN| SONY TEN 2" tvg-logo="https://lo1.in/ind/snytn2.png" group-title="UK",UK-IN| SONY TEN 2
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481192
+#EXTINF:-1 tvg-id="sonyten3hd.in" tvg-name="UK-IN| SONY TEN 3" tvg-logo="https://lo1.in/ind/snytn3.png" group-title="UK",UK-IN| SONY TEN 3
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481193
+#EXTINF:-1 tvg-id="" tvg-name="UK-PK| PTV SPORTS" tvg-logo="https://lo1.in/pk/pts.png" group-title="UK",UK-PK| PTV SPORTS
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1481194
+
+#EXTINF:-1 tvg-id="bbc1.uk" tvg-name="UK| BBC 1 SD" tvg-logo="https://lo1.in/uk/bbc1.png" group-title="UK",UK| BBC 1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34330
+#EXTINF:-1 tvg-id="bbc2.uk" tvg-name="UK| BBC 2 SD" tvg-logo="https://lo1.in/uk/bbc2.png" group-title="UK",UK| BBC 2 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34329
+#EXTINF:-1 tvg-id="bbc3.uk" tvg-name="UK| BBC 3 SD" tvg-logo="https://lo1.in/uk/BBC 3.png" group-title="UK",UK| BBC 3 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/6367
+#EXTINF:-1 tvg-id="bbc4.uk" tvg-name="UK| BBC 4 / CBEEBIES SD" tvg-logo="https://lo1.in/uk/bbc4.png" group-title="UK",UK| BBC 4 / CBEEBIES SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34086
+#EXTINF:-1 tvg-id="itv1.uk" tvg-name="UK| ITV 1 SD" tvg-logo="https://lo1.in/uk/itv0.png" group-title="UK",UK| ITV 1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/28974
+#EXTINF:-1 tvg-id="itv2.uk" tvg-name="UK| ITV 2 SD" tvg-logo="https://lo1.in/uk/itv20.png" group-title="UK",UK| ITV 2 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/2288
+#EXTINF:-1 tvg-id="itv2plus1.uk" tvg-name="UK| ITV 2+1 SD" tvg-logo="https://lo1.in/uk/itv20.png" group-title="UK",UK| ITV 2+1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164248
+#EXTINF:-1 tvg-id="itv3.uk" tvg-name="UK| ITV 3 SD" tvg-logo="https://lo1.in/uk/itv30.png" group-title="UK",UK| ITV 3 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34389
+#EXTINF:-1 tvg-id="itv3plus1.uk" tvg-name="UK| ITV 3+1 SD" tvg-logo="https://lo1.in/uk/itv3.png" group-title="UK",UK| ITV 3+1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164236
+#EXTINF:-1 tvg-id="itv4.uk" tvg-name="UK| ITV 4 SD" tvg-logo="https://lo1.in/uk/itv40.png" group-title="UK",UK| ITV 4 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34390
+#EXTINF:-1 tvg-id="channel5.uk" tvg-name="UK| CHANNEL 5 SD" tvg-logo="https://lo1.in/uk/chal5.png" group-title="UK",UK| CHANNEL 5 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34324
+#EXTINF:-1 tvg-id="channel4.uk" tvg-name="UK| CHANNEL 4 SD" tvg-logo="https://lo1.in/uk/chal4.png" group-title="UK",UK| CHANNEL 4 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34323
+#EXTINF:-1 tvg-id="channel4plus1.uk" tvg-name="UK| CHANNEL 4+1 SD" tvg-logo="https://lo1.in/uk/chal4.png" group-title="UK",UK| CHANNEL 4+1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164243
+#EXTINF:-1 tvg-id="e4.uk" tvg-name="UK| E4 SD" tvg-logo="https://lo1.in/uk/e40.png" group-title="UK",UK| E4 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34149
+#EXTINF:-1 tvg-id="bbcnews.uk" tvg-name="UK| BBC NEWS SD" tvg-logo="https://lo1.in/uk/bbcns.png" group-title="UK",UK| BBC NEWS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/2281
+#EXTINF:-1 tvg-id="cnn.uk" tvg-name="UK| CNN SD" tvg-logo="https://lo1.in/uk/cnn.png" group-title="UK",UK| CNN SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34282
+#EXTINF:-1 tvg-id="skynews.uk" tvg-name="UK| SKY NEWS SD" tvg-logo="https://lo1.in/uk/skyns.png" group-title="UK",UK| SKY NEWS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34104
+#EXTINF:-1 tvg-id="utv.uk" tvg-name="UK| UTV SD" tvg-logo="https://lo1.in/uk/utv.png" group-title="UK",UK| UTV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/2253
+#EXTINF:-1 tvg-id="virginmediaone.ie" tvg-name="UK| VIRGIN ONE SD" tvg-logo="https://lo1.in/uk/virgn.png" group-title="UK",UK| VIRGIN ONE SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164251
+#EXTINF:-1 tvg-id="aljazeera.uk" tvg-name="UK| AL JAZEERA SD" tvg-logo="https://lo1.in/uk/aljz.png" group-title="UK",UK| AL JAZEERA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164250
+#EXTINF:-1 tvg-id="cnbc.uk" tvg-name="UK| CNBC SD" tvg-logo="https://lo1.in/uk/CNBC FHD.png" group-title="UK",UK| CNBC SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164239
+#EXTINF:-1 tvg-id="euronews.uk" tvg-name="UK| EURO NEWS SD" tvg-logo="https://lo1.in/uk/eurns.png" group-title="UK",UK| EURO NEWS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29115
+#EXTINF:-1 tvg-id="gbnews.uk" tvg-name="UK| GB NEWS SD" tvg-logo="https://lo1.in/uk/gb0.png" group-title="UK",UK| GB NEWS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/149594
+#EXTINF:-1 tvg-id="foxnews.us" tvg-name="UK| FOX NEWS SD" tvg-logo="https://lo1.in/uk/FOX NEWS.png" group-title="UK",UK| FOX NEWS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/6558
+#EXTINF:-1 tvg-id="abpnews.in" tvg-name="UK| ABP NEWS SD" tvg-logo="https://lo1.in/uk/abpns.png" group-title="UK",UK| ABP NEWS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34322
+#EXTINF:-1 tvg-id="4seven.uk" tvg-name="UK| 4SEVEN SD" tvg-logo="https://lo1.in/uk/4sev.png" group-title="UK",UK| 4SEVEN SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/941432
+#EXTINF:-1 tvg-id="stv.uk" tvg-name="UK| STV SD" tvg-logo="https://lo1.in/uk/stv1.png" group-title="UK",UK| STV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34061
+#EXTINF:-1 tvg-id="stv.uk" tvg-name="UK| STV EAST SD" tvg-logo="https://lo1.in/uk/stv1.png" group-title="UK",UK| STV EAST SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34089
+#EXTINF:-1 tvg-id="stv.uk" tvg-name="UK| STV WEST SD" tvg-logo="https://lo1.in/uk/stv1.png" group-title="UK",UK| STV WEST SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34078
+#EXTINF:-1 tvg-id="s4c.uk" tvg-name="UK| S4C SD" tvg-logo="https://lo1.in/uk/s4c.png" group-title="UK",UK| S4C SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34111
+#EXTINF:-1 tvg-id="takbeertv.uk" tvg-name="UK| TAKBEER TV SD" tvg-logo="https://lo1.in/uk/takb.png" group-title="UK",UK| TAKBEER TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34074
+#EXTINF:-1 tvg-id="alibi.uk" tvg-name="UK| ALIBI SD" tvg-logo="https://lo1.in/uk/alibi.png" group-title="UK",UK| ALIBI SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164237
+#EXTINF:-1 tvg-id="bloombergtv.uk" tvg-name="UK| BLOOMBERG SD" tvg-logo="https://lo1.in/uk/blomb.png" group-title="UK",UK| BLOOMBERG SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164235
+#EXTINF:-1 tvg-id="" tvg-name="UK| CHSTV SD" tvg-logo="https://lo1.in/uk/flg.png" group-title="UK",UK| CHSTV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/19166
+
+#EXTINF:-1 tvg-id="skyarts.uk" tvg-name="UK| SKY ARTS SD" tvg-logo="https://lo1.in/uk/skyart.png" group-title="UK",UK| SKY ARTS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34109
+#EXTINF:-1 tvg-id="skyatlantic.uk" tvg-name="UK| SKY ATLANTIC SD" tvg-logo="https://lo1.in/uk/SKY ATLANTIC.png" group-title="UK",UK| SKY ATLANTIC SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34108
+#EXTINF:-1 tvg-id="skywitness.uk" tvg-name="UK| SKY WITNESS SD" tvg-logo="https://lo1.in/uk/skywtn.png" group-title="UK",UK| SKY WITNESS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34100
+#EXTINF:-1 tvg-id="skymax.uk" tvg-name="UK| Sky MAX SD" tvg-logo="https://lo1.in/alb/skymx.png" group-title="UK",UK| Sky MAX SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/718
+#EXTINF:-1 tvg-id="" tvg-name="UK| SKY TWO SD" tvg-logo="https://lo1.in/uk/sky2.png" group-title="UK",UK| SKY TWO SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34101
+#EXTINF:-1 tvg-id="skycomedy.uk" tvg-name="UK| SKY COMEDY SD" tvg-logo="https://lo1.in/uk/SkyComedy.png" group-title="UK",UK| SKY COMEDY SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1108010
+#EXTINF:-1 tvg-id="atnbangla.uk" tvg-name="UK| ATN BANGLA UK SD" tvg-logo="https://lo1.in/uk/atnbn.png" group-title="UK",UK| ATN BANGLA UK SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34331
+#EXTINF:-1 tvg-id="bestdirect.uk" tvg-name="UK| BEST DIRECT SD" tvg-logo="https://lo1.in/uk/besdr.png" group-title="UK",UK| BEST DIRECT SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/33830
+#EXTINF:-1 tvg-id="cbsreality.uk" tvg-name="UK| CBS REALITY SD" tvg-logo="https://lo1.in/uk/cbsrl.png" group-title="UK",UK| CBS REALITY SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34327
+#EXTINF:-1 tvg-id="challenge.uk" tvg-name="UK| CHALLENGE SD" tvg-logo="https://lo1.in/uk/chal.png" group-title="UK",UK| CHALLENGE SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34328
+#EXTINF:-1 tvg-id="comedycentral.uk" tvg-name="UK| COMEDY CENTRAL SD" tvg-logo="https://lo1.in/uk/cmdcen.png" group-title="UK",UK| COMEDY CENTRAL SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34278
+#EXTINF:-1 tvg-id="comedyxtra.uk" tvg-name="UK| COMEDY XTRA SD" tvg-logo="https://lo1.in/uk/cmdxt.png" group-title="UK",UK| COMEDY XTRA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34281
+#EXTINF:-1 tvg-id="5select.uk" tvg-name="UK| 5 DRAMA SD" tvg-logo="https://lo1.in/uk/5DRAMA.png" group-title="UK",UK| 5 DRAMA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34341
+#EXTINF:-1 tvg-id="5star.uk" tvg-name="UK| 5STAR SD" tvg-logo="https://lo1.in/uk/5STAR.png" group-title="UK",UK| 5STAR SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34339
+#EXTINF:-1 tvg-id="dave.uk" tvg-name="UK| DAVE SD" tvg-logo="https://lo1.in/uk/DAVE.png" group-title="UK",UK| DAVE SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34124
+#EXTINF:-1 tvg-id="davejavu.uk" tvg-name="UK| DAVE JA-VU SD" tvg-logo="https://lo1.in/uk/davj.png" group-title="UK",UK| DAVE JA-VU SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/33829
+#EXTINF:-1 tvg-id="foodnetwork.uk" tvg-name="UK| FOOD NETWORK SD" tvg-logo="https://lo1.in/uk/fodnet.png" group-title="UK",UK| FOOD NETWORK SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34192
+#EXTINF:-1 tvg-id="gold.uk" tvg-name="UK| GOLD SD" tvg-logo="https://lo1.in/uk/GOLD.png" group-title="UK",UK| GOLD SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34196
+#EXTINF:-1 tvg-id="goldplus1.uk" tvg-name="UK| GOLD+1 SD" tvg-logo="https://lo1.in/uk/GOLD+1.png" group-title="UK",UK| GOLD+1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164267
+#EXTINF:-1 tvg-id="fiveusa.uk" tvg-name="UK| 5 USA SD" tvg-logo="https://lo1.in/uk/5usa.png" group-title="UK",UK| 5 USA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34340
+#EXTINF:-1 tvg-id="" tvg-name="UK| PICK SD" tvg-logo="https://lo1.in/uk/pick.png" group-title="UK",UK| PICK SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34360
+#EXTINF:-1 tvg-id="questred.uk" tvg-name="UK| QUEST RED SD" tvg-logo="https://lo1.in/uk/red.png" group-title="UK",UK| QUEST RED SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34120
+#EXTINF:-1 tvg-id="quest.uk" tvg-name="UK| QUEST SD" tvg-logo="https://lo1.in/uk/que.png" group-title="UK",UK| QUEST SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34119
+#EXTINF:-1 tvg-id="qvcbeauty.uk" tvg-name="UK| QVC BEAUTY SD" tvg-logo="https://lo1.in/uk/qvcbty0.png" group-title="UK",UK| QVC BEAUTY SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29144
+#EXTINF:-1 tvg-id="qvcextra.uk" tvg-name="UK| QVC EXTRA SD" tvg-logo="https://lo1.in/uk/qvcex.png" group-title="UK",UK| QVC EXTRA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/33817
+#EXTINF:-1 tvg-id="qvc.uk" tvg-name="UK| QVC SD" tvg-logo="https://lo1.in/uk/qvc.png" group-title="UK",UK| QVC SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29142
+#EXTINF:-1 tvg-id="qvcstyle.uk" tvg-name="UK| QVC STYLE SD" tvg-logo="https://lo1.in/uk/qvcsl0.png" group-title="UK",UK| QVC STYLE SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29143
+#EXTINF:-1 tvg-id="" tvg-name="UK| TOGETHER SD" tvg-logo="https://lo1.in/uk/flgk.png" group-title="UK",UK| TOGETHER SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1473962
+#EXTINF:-1 tvg-id="really.uk" tvg-name="UK| REALLY SD" tvg-logo="https://lo1.in/uk/real.png" group-title="UK",UK| REALLY SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34117
+#EXTINF:-1 tvg-id="" tvg-name="UK| SHEFFIELD LIVE TV SD" tvg-logo="https://lo1.in/uk/sheflv.png" group-title="UK",UK| SHEFFIELD LIVE TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34431
+#EXTINF:-1 tvg-id="more4.uk" tvg-name="UK| MORE4 SD" tvg-logo="https://lo1.in/uk/mor4.png" group-title="UK",UK| MORE4 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29008
+#EXTINF:-1 tvg-id="more4plus1.uk" tvg-name="UK| MORE4+1 SD" tvg-logo="https://lo1.in/uk/mor4.png" group-title="UK",UK| MORE4+1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164265
+#EXTINF:-1 tvg-id="sonytv.uk" tvg-name="UK| SONY TV SD" tvg-logo="https://lo1.in/uk/sony.png" group-title="UK",UK| SONY TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34091
+#EXTINF:-1 tvg-id="syfy.uk" tvg-name="UK| SYFY SD" tvg-logo="https://lo1.in/uk/syfy.png" group-title="UK",UK| SYFY SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/2239
+#EXTINF:-1 tvg-id="tlc.uk" tvg-name="UK| TLC SD" tvg-logo="https://lo1.in/uk/tlc.png" group-title="UK",UK| TLC SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34072
+#EXTINF:-1 tvg-id="travelxp.uk" tvg-name="UK| TRAVELXP SD" tvg-logo="https://lo1.in/uk/trvlx.png" group-title="UK",UK| TRAVELXP SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34071
+#EXTINF:-1 tvg-id="tbnenlace.us" tvg-name="UK| TBN UK SD" tvg-logo="https://lo1.in/uk/tbn.png" group-title="UK",UK| TBN UK SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164268
+#EXTINF:-1 tvg-id="e4plus1.uk" tvg-name="UK| E4+1 SD" tvg-logo="https://lo1.in/uk/e40.png" group-title="UK",UK| E4+1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164266
+#EXTINF:-1 tvg-id="courttv.uk" tvg-name="UK| COURT TV SD" tvg-logo="https://lo1.in/uk/cour.png" group-title="UK",UK| COURT TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164264
+#EXTINF:-1 tvg-id="skyone.uk" tvg-name="UK| SKY ONE SD" tvg-logo="https://lo1.in/ger/skyon.png" group-title="UK",UK| SKY ONE SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34103
+#EXTINF:-1 tvg-id="" tvg-name="UK| WATCH SD" tvg-logo="https://lo1.in/uk/watc.png" group-title="UK",UK| WATCH SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164263
+#EXTINF:-1 tvg-id="" tvg-name="UK| PARAMOUNT NETWORK SD" tvg-logo="https://lo1.in/uk/prmnt.png" group-title="UK",UK| PARAMOUNT NETWORK SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/6674
+
+#EXTINF:-1 tvg-id="horseandcountry.uk" tvg-name="UK| HORSE AND COUNTRY" tvg-logo="https://lo1.in/uk/hrscnt.png" group-title="UK",UK| HORSE AND COUNTRY
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29051
+#EXTINF:-1 tvg-id="racinguk.uk" tvg-name="UK| RACING UK HD" tvg-logo="https://lo1.in/uk/racg.png" group-title="UK",UK| RACING UK HD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29042
+#EXTINF:-1 tvg-id="racinguk.uk" tvg-name="UK| RACING UK SD" tvg-logo="https://lo1.in/uk/racg.png" group-title="UK",UK| RACING UK SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34118
+#EXTINF:-1 tvg-id="racinguk.uk" tvg-name="UK| RACING.COM" tvg-logo="https://lo1.in/uk/racg.png" group-title="UK",UK| RACING.COM
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/33839
+
+#EXTINF:-1 tvg-id="skyaction.uk" tvg-name="UK| SKY CINEMA ACTION SD" tvg-logo="https://lo1.in/uk/skycnac.png" group-title="UK",UK| SKY CINEMA ACTION SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29062
+#EXTINF:-1 tvg-id="skycinemacomedy.uk" tvg-name="UK| SKY CINEMA COMEDY SD" tvg-logo="https://lo1.in/uk/skycncmy.png" group-title="UK",UK| SKY CINEMA COMEDY SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29064
+#EXTINF:-1 tvg-id="skydrama.uk" tvg-name="UK| SKY CINEMA DRAMA SD" tvg-logo="https://lo1.in/uk/skycnmdr.png" group-title="UK",UK| SKY CINEMA DRAMA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29066
+#EXTINF:-1 tvg-id="skyfamily.uk" tvg-name="UK| SKY CINEMA FAMILY SD" tvg-logo="https://lo1.in/uk/SKY CINEMA FAMILY.png" group-title="UK",UK| SKY CINEMA FAMILY SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29060
+#EXTINF:-1 tvg-id="skygreats.uk" tvg-name="UK| SKY CINEMA GREATS SD" tvg-logo="https://lo1.in/uk/skycng.png" group-title="UK",UK| SKY CINEMA GREATS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29058
+#EXTINF:-1 tvg-id="skyhits.uk" tvg-name="UK| SKY CINEMA HITS SD" tvg-logo="https://lo1.in/uk/SKY CINEMA HITS.png" group-title="UK",UK| SKY CINEMA HITS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29056
+#EXTINF:-1 tvg-id="skypremiere.uk" tvg-name="UK| SKY CINEMA PREMIERE SD" tvg-logo="https://lo1.in/uk/skycn.png" group-title="UK",UK| SKY CINEMA PREMIERE SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29054
+#EXTINF:-1 tvg-id="skyscifihorror.uk" tvg-name="UK| SKY CINEMA SCIFI SD" tvg-logo="https://lo1.in/uk/skycnsi10.png" group-title="UK",UK| SKY CINEMA SCIFI SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29068
+#EXTINF:-1 tvg-id="skythriller.uk" tvg-name="UK| SKY CINEMA THRILLER SD" tvg-logo="https://lo1.in/uk/skycntr.png" group-title="UK",UK| SKY CINEMA THRILLER SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34107
+#EXTINF:-1 tvg-id="" tvg-name="UK| ZEE TV SD" tvg-logo="https://lo1.in/uk/zee.png" group-title="UK",UK| ZEE TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1352781
+#EXTINF:-1 tvg-id="movies24.uk" tvg-name="UK| MOVIES 24 SD" tvg-logo="https://lo1.in/uk/mov24.png" group-title="UK",UK| MOVIES 24 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1515158
+#EXTINF:-1 tvg-id="movies24plus.uk" tvg-name="UK| MOVIES 24+1 SD" tvg-logo="https://lo1.in/uk/mov24.png" group-title="UK",UK| MOVIES 24+1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/1515159
+#EXTINF:-1 tvg-id="" tvg-name="UK| SONY MOVIES SD" tvg-logo="https://lo1.in/uk/snymv.png" group-title="UK",UK| SONY MOVIES SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29071
+#EXTINF:-1 tvg-id="" tvg-name="UK| SONY MOVIES ACTION +1 SD" tvg-logo="https://lo1.in/uk/sintl.png" group-title="UK",UK| SONY MOVIES ACTION +1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29073
+#EXTINF:-1 tvg-id="sonytv.uk" tvg-name="UK| SONY CHANNEL SD" tvg-logo="https://lo1.in/uk/SONY CHANNEL.png" group-title="UK",UK| SONY CHANNEL SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34094
+#EXTINF:-1 tvg-id="legendxtra.uk" tvg-name="UK| LEGEND XTRA SD" tvg-logo="https://lo1.in/uk/horch.png" group-title="UK",UK| LEGEND XTRA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29072
+#EXTINF:-1 tvg-id="" tvg-name="UK| CBS ACTION SD" tvg-logo="https://lo1.in/uk/cbcjs.png " group-title="UK",UK| CBS ACTION SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/6554
+#EXTINF:-1 tvg-id="" tvg-name="UK| CBS DRAMA SD" tvg-logo="https://lo1.in/uk/cbsdr.png" group-title="UK",UK| CBS DRAMA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34326
+#EXTINF:-1 tvg-id="" tvg-name="UK| VOX AFRICA SD" tvg-logo="https://lo1.in/uk/vxaf.png" group-title="UK",UK| VOX AFRICA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164259
+#EXTINF:-1 tvg-id="5action.uk" tvg-name="UK| 5 Action SD" tvg-logo="https://lo1.in/uk/flg.png" group-title="UK",UK| 5 Action SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/3946
+#EXTINF:-1 tvg-id="film4.uk" tvg-name="UK| FILM4 SD" tvg-logo="https://lo1.in/uk/flm40.png" group-title="UK",UK| FILM4 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34191
+#EXTINF:-1 tvg-id="film4plus1.uk" tvg-name="UK| FILM4+1 SD" tvg-logo="https://lo1.in/uk/flm40.png" group-title="UK",UK| FILM4+1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164258
+#EXTINF:-1 tvg-id="talkingpictures.uk" tvg-name="UK| TALKING PICTURES TV" tvg-logo="https://lo1.in/uk/talkpi.png" group-title="UK",UK| TALKING PICTURES TV
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29074
+#EXTINF:-1 tvg-id="drama.uk" tvg-name="UK| DRAMA SD" tvg-logo="https://lo1.in/uk/dr.png" group-title="UK",UK| DRAMA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34136
+#EXTINF:-1 tvg-id="" tvg-name="UK| TCM SD" tvg-logo="https://lo1.in/uk/tcm.png" group-title="UK",UK| TCM SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/33852
+
+#EXTINF:-1 tvg-id="animalplanet.uk" tvg-name="UK| ANIMAL PLANET SD" tvg-logo="https://lo1.in/uk/anlpl.png" group-title="UK",UK| ANIMAL PLANET SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/2240
+#EXTINF:-1 tvg-id="blaze.uk" tvg-name="UK| BLAZE SD" tvg-logo="https://lo1.in/uk/blze.png" group-title="UK",UK| BLAZE SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29079
+#EXTINF:-1 tvg-id="crimeandinvestigationnetwork.uk" tvg-name="UK| CRIME & INVESTIGATION SD" tvg-logo="https://lo1.in/uk/criminv.png" group-title="UK",UK| CRIME & INVESTIGATION SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34247
+#EXTINF:-1 tvg-id="investigationdiscovery.uk" tvg-name="UK| DISCOVERY ID SD" tvg-logo="https://lo1.in/uk/disid.png" group-title="UK",UK| DISCOVERY ID SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/150758
+#EXTINF:-1 tvg-id="discoveryhistory.uk" tvg-name="UK| DISCOVERY HISTORY SD" tvg-logo="https://lo1.in/uk/disch.png" group-title="UK",UK| DISCOVERY HISTORY SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34125
+#EXTINF:-1 tvg-id="discoveryscience.uk" tvg-name="UK| DISCOVERY SCIENCE SD" tvg-logo="https://lo1.in/uk/discnc.png" group-title="UK",UK| DISCOVERY SCIENCE SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34126
+#EXTINF:-1 tvg-id="discoverychannel.uk" tvg-name="UK| DISCOVERY CHANNEL SD" tvg-logo="https://lo1.in/uk/disvry.png" group-title="UK",UK| DISCOVERY CHANNEL SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34135
+#EXTINF:-1 tvg-id="discoveryturboplus1.uk" tvg-name="UK| DISCOVERY TURBO +1 SD" tvg-logo="https://lo1.in/uk/distrb.png" group-title="UK",UK| DISCOVERY TURBO +1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34060
+#EXTINF:-1 tvg-id="discoveryturbo.uk" tvg-name="UK| DISCOVERY TURBO SD" tvg-logo="https://lo1.in/uk/distrb.png" group-title="UK",UK| DISCOVERY TURBO SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34134
+#EXTINF:-1 tvg-id="discoverydmax.uk" tvg-name="UK| DMAX SD" tvg-logo="https://lo1.in/uk/dmax.png" group-title="UK",UK| DMAX SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/33828
+#EXTINF:-1 tvg-id="eden.uk" tvg-name="UK| EDEN SD" tvg-logo="https://lo1.in/uk/eden.png" group-title="UK",UK| EDEN SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34170
+#EXTINF:-1 tvg-id="history2.uk" tvg-name="UK| SKY HISTORY 2 SD" tvg-logo="https://lo1.in/uk/h2.png" group-title="UK",UK| SKY HISTORY 2 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34202
+#EXTINF:-1 tvg-id="natgeo.uk" tvg-name="UK| NAT GEO SD" tvg-logo="https://lo1.in/uk/natwildd.png" group-title="UK",UK| NAT GEO SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34367
+#EXTINF:-1 tvg-id="natgeowild.uk" tvg-name="UK| NAT GEO WILD SD" tvg-logo="https://lo1.in/uk/natgeow.png" group-title="UK",UK| NAT GEO WILD SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34366
+#EXTINF:-1 tvg-id="pbsamerica.uk" tvg-name="UK| PBS AMERICA SD" tvg-logo="https://lo1.in/uk/pbsusa.png" group-title="UK",UK| PBS AMERICA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34354
+#EXTINF:-1 tvg-id="skycrime.uk" tvg-name="UK| SKY CRIME SD" tvg-logo="https://lo1.in/uk/skycr.png" group-title="UK",UK| SKY CRIME SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34106
+#EXTINF:-1 tvg-id="skydocumentaries.uk" tvg-name="UK| SKY DOCUMENTARIES SD" tvg-logo="https://lo1.in/uk/skydoc.png" group-title="UK",UK| SKY DOCUMENTARIES SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/33845
+#EXTINF:-1 tvg-id="skyhistory.uk" tvg-name="UK| SKY HISTORY SD" tvg-logo="https://lo1.in/uk/skyhsy.png" group-title="UK",UK| SKY HISTORY SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34394
+#EXTINF:-1 tvg-id="skynature.uk" tvg-name="UK| SKY NATURE SD" tvg-logo="https://lo1.in/uk/SKY NATURE.png" group-title="UK",UK| SKY NATURE SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/33846
+#EXTINF:-1 tvg-id="" tvg-name="UK| TRAVEL CHANNEL" tvg-logo="https://lo1.in/uk/trach.png" group-title="UK",UK| TRAVEL CHANNEL
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/29092
+#EXTINF:-1 tvg-id="" tvg-name="UK| UNIVERSAL CHANNEL" tvg-logo="https://lo1.in/uk/unich.png" group-title="UK",UK| UNIVERSAL CHANNEL
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/50630
+#EXTINF:-1 tvg-id="" tvg-name="UK| LIFETIME SD" tvg-logo="https://lo1.in/uk/lftm.png" group-title="UK",UK| LIFETIME SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164261
+#EXTINF:-1 tvg-id="smithsonian.uk" tvg-name="UK| SMITHSONIAN SD" tvg-logo="https://lo1.in/uk/smso.png" group-title="UK",UK| SMITHSONIAN SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164260
+#EXTINF:-1 tvg-id="yesterday.uk" tvg-name="UK| YESTERDAY SD" tvg-logo="https://lo1.in/uk/yestr.png" group-title="UK",UK| YESTERDAY SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34064
+
+#EXTINF:-1 tvg-id="babytv.uk" tvg-name="UK| BABY TV SD" tvg-logo="https://lo1.in/uk/bby.png" group-title="UK",UK| BABY TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/33831
+#EXTINF:-1 tvg-id="skykids.uk" tvg-name="UK| SKY KIDS SD" tvg-logo="https://lo1.in/uk/SKY KIDS.png" group-title="UK",UK| SKY KIDS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/3931
+#EXTINF:-1 tvg-id="boomerang.uk" tvg-name="UK| BOOMERANG SD" tvg-logo="https://lo1.in/beinn/boomerangf.png" group-title="UK",UK| BOOMERANG SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34321
+#EXTINF:-1 tvg-id="boomerangplus1.uk" tvg-name="UK| BOOMRANG +1 SD" tvg-logo="https://lo1.in/beinn/boomerangf.png" group-title="UK",UK| BOOMRANG +1 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/33292
+#EXTINF:-1 tvg-id="cartoonnetwork.uk" tvg-name="UK| CARTOON NETWORK SD" tvg-logo="https://lo1.in/uk/crtn.png" group-title="UK",UK| CARTOON NETWORK SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34319
+#EXTINF:-1 tvg-id="cartoonito.uk" tvg-name="UK| CARTOONITO HD" tvg-logo="https://lo1.in/uk/cartn.png" group-title="UK",UK| CARTOONITO HD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34318
+#EXTINF:-1 tvg-id="nickjunior.uk" tvg-name="UK| NICK JR SD" tvg-logo="https://lo1.in/uk/nicjr.png" group-title="UK",UK| NICK JR SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34362
+#EXTINF:-1 tvg-id="nickjrtoo.uk" tvg-name="UK| NICK JR. TOO SD" tvg-logo="https://lo1.in/uk/nicjrt.png" group-title="UK",UK| NICK JR. TOO SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34361
+#EXTINF:-1 tvg-id="rtejr.ie" tvg-name="UK| RTE JR SD" tvg-logo="https://lo1.in/uk/rtej.png" group-title="UK",UK| RTE JR SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/132744
+#EXTINF:-1 tvg-id="nickelodeon.uk" tvg-name="UK| NICKELODEON SD" tvg-logo="https://lo1.in/uk/nikdd.png" group-title="UK",UK| NICKELODEON SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34363
+#EXTINF:-1 tvg-id="nicktoons.uk" tvg-name="UK| NICKTOONS SD" tvg-logo="https://lo1.in/uk/nictn.png" group-title="UK",UK| NICKTOONS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34364
+
+#EXTINF:-1 tvg-id="92news.pk" tvg-name="UK| 92 NEWS SD" tvg-logo="https://lo1.in/uk/92ns.png" group-title="UK",UK| 92 NEWS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34333
+#EXTINF:-1 tvg-id="aajtak.uk" tvg-name="UK| AAJ TAK SD" tvg-logo="https://lo1.in/uk/aajt.png" group-title="UK",UK| AAJ TAK SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34332
+#EXTINF:-1 tvg-id="akaalchannel.uk" tvg-name="UK| AKAAL TV SD" tvg-logo="https://lo1.in/uk/aka.png" group-title="UK",UK| AKAAL TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34430
+#EXTINF:-1 tvg-id="kanshitv.uk" tvg-name="UK| KANSHI TV SD" tvg-logo="https://lo1.in/uk/kanshi.png" group-title="UK",UK| KANSHI TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34377
+#EXTINF:-1 tvg-id="ndtv247.uk" tvg-name="UK| NDTV 24X7 SD" tvg-logo="https://lo1.in/uk/ndt24x.png" group-title="UK",UK| NDTV 24X7 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34365
+#EXTINF:-1 tvg-id="colorscineplex.uk" tvg-name="UK| COLORS CINEPLEX SD" tvg-logo="https://lo1.in/uk/clrsnc0.png" group-title="UK",UK| COLORS CINEPLEX SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34277
+#EXTINF:-1 tvg-id="colors.uk" tvg-name="UK| COLORS SD" tvg-logo="https://lo1.in/uk/colr0.png" group-title="UK",UK| COLORS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34279
+#EXTINF:-1 tvg-id="colorsrishtey.uk" tvg-name="UK| COLORS RISHTEY SD" tvg-logo="https://lo1.in/uk/clrsr0.png" group-title="UK",UK| COLORS RISHTEY SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34280
+#EXTINF:-1 tvg-id="ptvglobal.uk" tvg-name="UK| PTV GLOBAL SD" tvg-logo="https://lo1.in/uk/ptvgl.png" group-title="UK",UK| PTV GLOBAL SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34122
+#EXTINF:-1 tvg-id="humeurope.uk" tvg-name="UK| HUM EUROPE SD" tvg-logo="https://lo1.in/uk/humer.png" group-title="UK",UK| HUM EUROPE SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34391
+#EXTINF:-1 tvg-id="hummasala.uk" tvg-name="UK| HUM MASALA SD" tvg-logo="https://lo1.in/uk/hummas.png" group-title="UK",UK| HUM MASALA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34392
+#EXTINF:-1 tvg-id="humnews.pk" tvg-name="UK| HUM NEWS SD" tvg-logo="https://lo1.in/uk/humns.png" group-title="UK",UK| HUM NEWS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34393
+#EXTINF:-1 tvg-id="geotv.uk" tvg-name="UK| GEO KAHANI SD" tvg-logo="https://lo1.in/uk/geok.png" group-title="UK",UK| GEO KAHANI SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34193
+#EXTINF:-1 tvg-id="madanichannel.uk" tvg-name="UK| MADANI CHANNEL SD" tvg-logo="https://lo1.in/uk/madan.png" group-title="UK",UK| MADANI CHANNEL SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34376
+#EXTINF:-1 tvg-id="sangat.uk" tvg-name="UK| SANGAT SD" tvg-logo="https://lo1.in/uk/sang.png" group-title="UK",UK| SANGAT SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34115
+#EXTINF:-1 tvg-id="sonymax2.uk" tvg-name="UK| SONY MAX 2 SD" tvg-logo="https://lo1.in/uk/snym2.png" group-title="UK",UK| SONY MAX 2 SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34112
+#EXTINF:-1 tvg-id="sonymax.uk" tvg-name="UK| SONY MAX SD" tvg-logo="https://lo1.in/uk/snymx.png" group-title="UK",UK| SONY MAX SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34113
+#EXTINF:-1 tvg-id="sonysab.uk" tvg-name="UK| SONY SAB SD" tvg-logo="https://lo1.in/uk/sonsb.png" group-title="UK",UK| SONY SAB SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34114
+#EXTINF:-1 tvg-id="" tvg-name="UK| 4MUSIC SD" tvg-logo="https://lo1.in/uk/4mu0.png" group-title="UK",UK| 4MUSIC SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34334
+#EXTINF:-1 tvg-id="clublandtv.uk" tvg-name="UK| CLUBLAND TV SD" tvg-logo="https://lo1.in/uk/clubl.png" group-title="UK",UK| CLUBLAND TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34289
+#EXTINF:-1 tvg-id="dunamis.uk" tvg-name="UK| DUNAMIS TV SD" tvg-logo="https://lo1.in/uk/DUNAMIS.png" group-title="UK",UK| DUNAMIS TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34137
+#EXTINF:-1 tvg-id="kerrang.uk" tvg-name="UK| KERRANG! SD" tvg-logo="https://lo1.in/uk/ker.png" group-title="UK",UK| KERRANG! SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34388
+#EXTINF:-1 tvg-id="kisstv.uk" tvg-name="UK| KISS SD" tvg-logo="https://lo1.in/uk/KISS.png" group-title="UK",UK| KISS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34386
+#EXTINF:-1 tvg-id="magic.uk" tvg-name="UK| MAGIC SD" tvg-logo="https://lo1.in/uk/magic.png" group-title="UK",UK| MAGIC SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34375
+#EXTINF:-1 tvg-id="mtvclassic.uk" tvg-name="UK| MTV CLASSIC SD" tvg-logo="https://lo1.in/uk/mtvcl.png" group-title="UK",UK| MTV CLASSIC SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34369
+#EXTINF:-1 tvg-id="mtvbase.uk" tvg-name="UK| MTV BASE SD" tvg-logo="https://lo1.in/uk/mtvbe.png" group-title="UK",UK| MTV BASE SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34370
+#EXTINF:-1 tvg-id="mtv.uk" tvg-name="UK| MTV SD" tvg-logo="https://lo1.in/uk/mtv.png" group-title="UK",UK| MTV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34374
+#EXTINF:-1 tvg-id="mtvlive.uk" tvg-name="UK| MTV LIVE SD" tvg-logo="https://lo1.in/uk/mtvlv.png" group-title="UK",UK| MTV LIVE SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/6675
+#EXTINF:-1 tvg-id="now70s.uk" tvg-name="UK| NOW 70S SD" tvg-logo="https://lo1.in/uk/now7.png" group-title="UK",UK| NOW 70S SD
+
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34357
+#EXTINF:-1 tvg-id="now80s.uk" tvg-name="UK| NOW 80S SD" tvg-logo="https://lo1.in/uk/now8.png" group-title="UK",UK| NOW 80S SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34356
+#EXTINF:-1 tvg-id="now90s.uk" tvg-name="UK| NOW ROCK SD" tvg-logo="https://lo1.in/uk/now9.png" group-title="UK",UK| NOW ROCK SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34355
+#EXTINF:-1 tvg-id="hiimpacttv.uk" tvg-name="UK| HI-IMPACT TV SD" tvg-logo="https://lo1.in/uk/hiimp.png" group-title="UK",UK| HI-IMPACT TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164257
+#EXTINF:-1 tvg-id="T26" tvg-name="UK| TRACE URBAN SD" tvg-logo="https://lo1.in/uk/TRACE URBAN.png" group-title="UK",UK| TRACE URBAN SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/6553
+#EXTINF:-1 tvg-id="ptcpunjabi.uk" tvg-name="UK| PTC PUNJABI SD" tvg-logo="https://lo1.in/uk/ptcpu.png" group-title="UK",UK| PTC PUNJABI SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164282
+#EXTINF:-1 tvg-id="sikhchannel.uk" tvg-name="UK| SIKH TV SD" tvg-logo="https://lo1.in/uk/sikh.png" group-title="UK",UK| SIKH TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164281
+#EXTINF:-1 tvg-id="sanskar.uk" tvg-name="UK| SANSKAR SD" tvg-logo="https://lo1.in/uk/sansk.png" group-title="UK",UK| SANSKAR SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164280
+#EXTINF:-1 tvg-id="aastha.uk" tvg-name="UK| AASTHA SD" tvg-logo="https://lo1.in/uk/aast.png" group-title="UK",UK| AASTHA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164279
+#EXTINF:-1 tvg-id="ktv.uk" tvg-name="UK| KTV INDIA SD" tvg-logo="https://lo1.in/uk/ktvind.png" group-title="UK",UK| KTV INDIA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164278
+#EXTINF:-1 tvg-id="b4umusic.uk" tvg-name="UK| B4U MUSIC SD" tvg-logo="https://lo1.in/uk/b4ums.png" group-title="UK",UK| B4U MUSIC SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164275
+#EXTINF:-1 tvg-id="b4umovies.uk" tvg-name="UK| B4U MOVIES SD" tvg-logo="https://lo1.in/uk/b4umv.png" group-title="UK",UK| B4U MOVIES SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/164274
+#EXTINF:-1 tvg-id="zeecinema.uk" tvg-name="UK| ZEE CINEMA SD" tvg-logo="https://lo1.in/uk/zec.png" group-title="UK",UK| ZEE CINEMA SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/34062
+#EXTINF:-1 tvg-id="zing.in" tvg-name="UK| ZING" tvg-logo="https://lo1.in/uk/ZING.png" group-title="UK",UK| ZING
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/6542
+#EXTINF:-1 tvg-id="" tvg-name="UK| B4U PLUS" tvg-logo="https://lo1.in/uk/B4U PLUS.png" group-title="UK",UK| B4U PLUS
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/6543
+#EXTINF:-1 tvg-id="" tvg-name="UK| SONY ASIA" tvg-logo="https://lo1.in/uk/sony.png" group-title="UK",UK| SONY ASIA
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/6544
+
+#EXTINF:-1 tvg-id="" tvg-name="✦●✦ PAKISTAN UK ✦●✦" tvg-logo="https://lo1.in/uk/flgk.png" group-title="UK",✦●✦ PAKISTAN UK ✦●✦
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/131533
+#EXTINF:-1 tvg-id="aryfamily.uk" tvg-name="UK| ARY FAMILY SD" tvg-logo="https://lo1.in/uk/aryfm.png" group-title="UK",UK| ARY FAMILY SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/131532
+#EXTINF:-1 tvg-id="geotv.uk" tvg-name="UK| GEO TV SD" tvg-logo="https://lo1.in/uk/geo.png" group-title="UK",UK| GEO TV SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/131531
+#EXTINF:-1 tvg-id="ptvhome.pk" tvg-name="UK| PTV HOME SD" tvg-logo="https://lo1.in/uk/ptvhm.png" group-title="UK",UK| PTV HOME SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/131530
+#EXTINF:-1 tvg-id="dawnnews.pk" tvg-name="UK| DAWN NEWS SD" tvg-logo="https://lo1.in/uk/dawns.png" group-title="UK",UK| DAWN NEWS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/131529
+#EXTINF:-1 tvg-id="" tvg-name="UK| NEW VISION SD" tvg-logo="https://lo1.in/uk/NEW VISION.png" group-title="UK",UK| NEW VISION SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/131528
+#EXTINF:-1 tvg-id="geonews.uk" tvg-name="UK| GEO NEWS SD" tvg-logo="https://lo1.in/uk/geons.png" group-title="UK",UK| GEO NEWS SD
+http://jesigeyq.msostvip.com:80/EDWJY6GL/ECXFDYUT/131527
