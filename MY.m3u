@@ -266,6 +266,11 @@ https://str001.peotv.lk/ndrm/live/tv-supreme/master.m3u8
 #EXTINF:-1 tvg-id="" group-title="Sri Lanka",Charana Tv
 https://edge3-moblive.yuppcdn.net/transhd2/smil:chtv05.smil/index.m3u8
 
+#EXTINF:0,24/7 Jackie Chan movies (1979-1990)
+http://93.174.95.125:1935/edge/_definst_/gby01m6h4xd3lag/playlist.m3u8?wowzasessionid=1420169835
+#EXTINF:0,24/7 Jackie Chan movies (1991-2008)
+http://93.174.95.125:1935/edge/_definst_/aq6ijlszct7wfl4/playlist.m3u8?wowzasessionid=1420169797
+
 #EXTINF:-1 tvg-id="" tvg-name="24/7-EN - ARNOLD SCHWARZENEGGER MOVIES" tvg-logo="https://lo1.in/FCB/247.png" group-title="Test",24/7-EN - ARNOLD SCHWARZENEGGER MOVIES
 #EXTINF:-1 tvg-id="" tvg-name="24/7-EN - JACKIE CHAN MOVIES" tvg-logo="https://lo1.in/FCB/247.png" group-title="Test",24/7-EN - JACKIE CHAN MOVIES
 #EXTINF:-1 tvg-logo="https://d1biytugnv36sr.cloudfront.net/resize?width=400&height=200&url=https://static.frequency.com/studio/sony/channels/EN_LG_FAST_ActionHits_ChannelLogo_Horizontal.png" group-title="Test",1105 Sony One | Action HITS
